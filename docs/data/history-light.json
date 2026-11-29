@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-11-29T01:44:06.414Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1511,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1029,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 768,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.028649049147937762,
+      "koArticles": {
+        "81121": {
+          "since": "2026-11-29T01:44:06.333Z",
+          "alerted": false,
+          "title": "이노스페이스 준궤도로켓 '세빛' 월요일 새벽 시험비행 재도전"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-11-29T01:14:05.398Z",
     "dsstore": {
       "ok": true,
@@ -1238,32 +1270,6 @@
     "dl": {
       "ok": true,
       "elapsed": 847,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-11-28T01:14:10.287Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1351,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 977,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 887,
       "slow": false,
       "imgBroken": false
     },
