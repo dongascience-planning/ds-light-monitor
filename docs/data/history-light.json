@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-11-30T03:44:20.104Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1805,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1194,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 812,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-11-30T03:14:07.078Z",
     "dsstore": {
       "ok": true,
@@ -1235,64 +1261,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-11-29T03:44:08.413Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1535,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 985,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 688,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05188448360254528,
-      "koArticles": {
-        "81126": {
-          "since": "2026-11-29T03:44:08.339Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 동해에서 1.2GW급 AI 데이터센터 첫 삽 外"
-        },
-        "81127": {
-          "since": "2026-11-29T03:44:08.339Z",
-          "alerted": false,
-          "title": "[과기원NOW] GIST, AI로 래퍼 김하온의 초기 랩 스타일 구현 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-11-29T03:14:28.122Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1478,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1078,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 859,
-      "slow": false,
-      "imgBroken": false
     }
   }
 ]
