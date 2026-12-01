@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-01T06:44:28.646Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1667,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1020,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2406,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-01T06:14:08.936Z",
     "dsstore": {
       "ok": true,
@@ -1216,43 +1242,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-11-30T06:44:08.731Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1227,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 889,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 808,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.06514657980456026,
-      "koArticles": {
-        "81139": {
-          "since": "2026-11-30T06:44:08.637Z",
-          "alerted": false,
-          "title": "현실로 걸어 나온 AI…감각부터 보안까지 DGIST 전기전자컴퓨터공학과"
-        },
-        "81140": {
-          "since": "2026-11-30T06:44:08.637Z",
-          "alerted": false,
-          "title": "항균성분 '페닐젖산' 김치 종류 따라 달라...배추김치서 가장 높아"
-        }
-      }
     }
   }
 ]
