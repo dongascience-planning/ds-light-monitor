@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-01T02:44:14.836Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1794,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1330,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2077,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05649988029686378,
+      "koArticles": {
+        "81157": {
+          "since": "2026-12-01T02:44:14.719Z",
+          "alerted": false,
+          "title": "북극 눈에 담긴 수은 흔적, 한라산 눈에서 발견"
+        },
+        "81158": {
+          "since": "2026-12-01T02:44:14.719Z",
+          "alerted": false,
+          "title": "100TB 대용량데이터 8분 20초만에 전송…과학기술 'AI 고속도로' 구축"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-01T02:14:10.571Z",
     "dsstore": {
       "ok": true,
@@ -1220,32 +1257,6 @@
           "title": "잘모르는 화학물질 구조 예측 AI 성능 3배 향상"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-11-30T02:44:11.167Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1511,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1121,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 726,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
