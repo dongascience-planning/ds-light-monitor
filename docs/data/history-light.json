@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-01T09:14:13.283Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1509,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1091,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2337,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03031694993109784,
+      "koArticles": {
+        "81171": {
+          "since": "2026-12-01T09:14:13.168Z",
+          "alerted": false,
+          "title": "[의학바이오게시판] 서울대, 알츠하이머병서 뇌 면역세포 기능 저하 원리 규명"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-01T08:44:30.424Z",
     "dsstore": {
       "ok": true,
@@ -1221,32 +1253,6 @@
     "dl": {
       "ok": true,
       "elapsed": 832,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-11-30T09:14:09.828Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1576,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1144,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 924,
       "slow": false,
       "imgBroken": false
     },
