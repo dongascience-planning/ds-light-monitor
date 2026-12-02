@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-02T02:14:16.055Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1266,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1320,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2250,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-02T01:44:13.980Z",
     "dsstore": {
       "ok": true,
@@ -1260,32 +1286,6 @@
           "title": "100TB 대용량데이터 8분 20초만에 전송…과학기술 'AI 고속도로' 구축"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-01T02:14:10.571Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1695,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1013,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2174,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
