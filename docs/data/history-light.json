@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-02T05:44:13.978Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1803,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1159,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2174,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02822395594309316,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-02T05:14:08.640Z",
     "dsstore": {
       "ok": true,
@@ -1237,70 +1263,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-01T05:44:13.209Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1349,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1035,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1854,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02999285884313259,
-      "koArticles": {
-        "81159": {
-          "since": "2026-12-01T05:14:32.480Z",
-          "alerted": false,
-          "title": "플러그 뽑고 가까운 거리는 걷고…기후위기 대응 나선 어린이들"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-01T05:14:32.534Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1715,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1187,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2413,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02999285884313259,
-      "koArticles": {
-        "81159": {
-          "since": "2026-12-01T05:14:32.480Z",
-          "alerted": false,
-          "title": "플러그 뽑고 가까운 거리는 걷고…기후위기 대응 나선 어린이들"
-        }
-      }
     }
   }
 ]
