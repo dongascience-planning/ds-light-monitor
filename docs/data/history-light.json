@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-02T04:44:10.699Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1511,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1161,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2110,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-02T04:14:11.940Z",
     "dsstore": {
       "ok": true,
@@ -1249,32 +1275,6 @@
           "title": "플러그 뽑고 가까운 거리는 걷고…기후위기 대응 나선 어린이들"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-01T04:44:09.150Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1357,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 976,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2131,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029780193807610492,
-      "koArticles": {}
     }
   }
 ]
