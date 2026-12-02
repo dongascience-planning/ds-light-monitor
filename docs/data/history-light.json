@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-02T08:44:19.272Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1261,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 929,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1793,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.025158711497766283,
+      "koArticles": {
+        "81210": {
+          "since": "2026-12-02T08:44:19.207Z",
+          "alerted": false,
+          "title": "엔비디아·스페이스X, 우주 데이터센터용 슈퍼컴 공개…2027년 우주 간다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-02T08:14:09.092Z",
     "dsstore": {
       "ok": true,
@@ -1267,38 +1299,6 @@
           "since": "2026-12-01T08:44:30.389Z",
           "alerted": false,
           "title": "겨울철 불청객 'RSV' 2주 새 입원환자 2배 급증"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-01T08:14:23.765Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1824,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1243,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2733,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02589827344843677,
-      "koArticles": {
-        "81167": {
-          "since": "2026-12-01T08:14:23.719Z",
-          "alerted": false,
-          "title": "'원인 불명 암' 뿌리 찾는다…英, 세계 최초 국가검사 도입"
         }
       }
     }
