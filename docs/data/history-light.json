@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-02T02:44:12.727Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1325,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 958,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1901,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.030747057410521257,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-02T02:14:16.055Z",
     "dsstore": {
       "ok": true,
@@ -1249,43 +1275,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-01T02:44:14.836Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1794,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1330,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2077,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05649988029686378,
-      "koArticles": {
-        "81157": {
-          "since": "2026-12-01T02:44:14.719Z",
-          "alerted": false,
-          "title": "북극 눈에 담긴 수은 흔적, 한라산 눈에서 발견"
-        },
-        "81158": {
-          "since": "2026-12-01T02:44:14.719Z",
-          "alerted": false,
-          "title": "100TB 대용량데이터 8분 20초만에 전송…과학기술 'AI 고속도로' 구축"
-        }
-      }
     }
   }
 ]
