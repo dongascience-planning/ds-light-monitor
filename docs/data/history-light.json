@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-02T07:14:08.223Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1357,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 980,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1932,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.029945553539019964,
+      "koArticles": {
+        "81189": {
+          "since": "2026-12-02T07:14:08.150Z",
+          "alerted": false,
+          "title": "AI, 양자내성암호 수학적 약점 제시…\"실제 해독은 비현실적\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-02T06:44:21.538Z",
     "dsstore": {
       "ok": true,
@@ -1256,32 +1288,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1792,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-01T06:44:28.646Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1667,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1020,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2406,
       "slow": false,
       "imgBroken": false
     },
