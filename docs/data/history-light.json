@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-03T09:14:10.145Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1614,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 877,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2095,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02993601462522852,
+      "koArticles": {
+        "81233": {
+          "since": "2026-12-03T06:14:13.333Z",
+          "alerted": true,
+          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T08:44:15.132Z",
     "dsstore": {
       "ok": true,
@@ -1362,38 +1394,6 @@
           "since": "2026-12-02T09:14:35.179Z",
           "alerted": false,
           "title": "[과기원NOW] KAIST, 치매 막는 ‘단백질 방패’ 무너뜨리는 구리 작용 원리 규명 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-02T08:44:19.272Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1261,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 929,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1793,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.025158711497766283,
-      "koArticles": {
-        "81210": {
-          "since": "2026-12-02T08:44:19.207Z",
-          "alerted": false,
-          "title": "엔비디아·스페이스X, 우주 데이터센터용 슈퍼컴 공개…2027년 우주 간다"
         }
       }
     }
