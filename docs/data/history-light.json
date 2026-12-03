@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-03T09:44:16.111Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1342,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1214,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2152,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02993601462522852,
+      "koArticles": {
+        "81233": {
+          "since": "2026-12-03T06:14:13.333Z",
+          "alerted": true,
+          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T09:14:10.145Z",
     "dsstore": {
       "ok": true,
@@ -1333,69 +1365,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T09:44:08.144Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1401,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 918,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2032,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T09:14:35.235Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1409,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1033,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2158,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05244166466201588,
-      "koArticles": {
-        "81214": {
-          "since": "2026-12-02T09:14:35.179Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 전국민 AI 서비스 ‘모두의 AI’로 확정 外"
-        },
-        "81215": {
-          "since": "2026-12-02T09:14:35.179Z",
-          "alerted": false,
-          "title": "[과기원NOW] KAIST, 치매 막는 ‘단백질 방패’ 무너뜨리는 구리 작용 원리 규명 外"
-        }
-      }
     }
   }
 ]
