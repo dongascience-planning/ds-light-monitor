@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-03T05:44:11.992Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1461,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1223,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2391,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0552046783625731,
+      "koArticles": {
+        "81230": {
+          "since": "2026-12-03T05:44:11.915Z",
+          "alerted": false,
+          "title": "\"유전자 통째로 갈아 끼우는 시대 온다\""
+        },
+        "81232": {
+          "since": "2026-12-03T05:44:11.915Z",
+          "alerted": false,
+          "title": "\"인재 양성·연구 방식 근본적 재설계\"…포스텍 개교 40주년"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T05:14:11.238Z",
     "dsstore": {
       "ok": true,
