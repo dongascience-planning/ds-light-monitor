@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-03T11:14:18.639Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1196,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1035,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1939,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02993601462522852,
+      "koArticles": {
+        "81233": {
+          "since": "2026-12-03T06:14:13.333Z",
+          "alerted": true,
+          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T10:44:09.598Z",
     "dsstore": {
       "ok": true,
@@ -1344,58 +1376,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2361,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T11:14:11.493Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1680,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1145,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2359,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T10:44:15.375Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1413,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 812,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1768,
       "slow": false,
       "imgBroken": false
     },
