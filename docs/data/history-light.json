@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-03T01:44:28.862Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1815,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1294,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2519,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.026413345690454126,
+      "koArticles": {
+        "81221": {
+          "since": "2026-12-03T01:44:28.797Z",
+          "alerted": false,
+          "title": "과기정통부 내년 예산 29조7290억…신규 기초연구 예산 소폭 증가"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T01:14:15.253Z",
     "dsstore": {
       "ok": true,
@@ -1253,32 +1285,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2250,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T01:44:13.980Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1248,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1023,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2080,
       "slow": false,
       "imgBroken": false
     },
