@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-03T07:14:11.658Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1742,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1133,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2229,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03024705610713461,
+      "koArticles": {
+        "81233": {
+          "since": "2026-12-03T06:14:13.333Z",
+          "alerted": false,
+          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T06:44:12.598Z",
     "dsstore": {
       "ok": true,
@@ -1314,64 +1346,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1907,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T07:14:08.223Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1357,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 980,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1932,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029945553539019964,
-      "koArticles": {
-        "81189": {
-          "since": "2026-12-02T07:14:08.150Z",
-          "alerted": false,
-          "title": "AI, 양자내성암호 수학적 약점 제시…\"실제 해독은 비현실적\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-02T06:44:21.538Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1583,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1165,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2803,
       "slow": false,
       "imgBroken": false
     },
