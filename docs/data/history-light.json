@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-03T01:14:15.253Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1406,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 912,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1970,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.030176415970287838,
+      "koArticles": {
+        "81220": {
+          "since": "2026-12-03T01:14:15.177Z",
+          "alerted": false,
+          "title": "전공의 12월 수련수당 40% 삭감…의료계, 예산 추계 실패 비판"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T00:44:12.063Z",
     "dsstore": {
       "ok": true,
@@ -1253,32 +1285,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T01:14:09.620Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1463,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 2004,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2136,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02650887573964497,
       "koArticles": {}
     }
   }
