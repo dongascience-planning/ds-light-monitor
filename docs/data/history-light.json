@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-03T23:44:12.863Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1423,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 865,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1917,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.055006031363088057,
+      "koArticles": {
+        "81244": {
+          "since": "2026-12-03T23:44:12.792Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 생명연, 화장품 원료 '비사볼올' 생산기술 독일에 이전 外"
+        },
+        "81245": {
+          "since": "2026-12-03T23:44:12.792Z",
+          "alerted": false,
+          "title": "[과기원NOW] DGIST 그림 동아리 '그래피디아' 소방안전 벽화로 표창 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T23:14:09.675Z",
     "dsstore": {
       "ok": true,
@@ -1416,32 +1453,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1727,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T23:44:09.613Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1671,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1114,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2282,
       "slow": false,
       "imgBroken": false
     },
