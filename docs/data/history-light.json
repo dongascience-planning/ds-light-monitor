@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-03T05:14:11.238Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1545,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 2414,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2191,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05500116036203295,
+      "koArticles": {
+        "81229": {
+          "since": "2026-12-03T05:14:11.183Z",
+          "alerted": false,
+          "title": "숨죽인 휴면 블랙홀 23개 찾았다…최대규모 '우리은하 지도' 공개"
+        },
+        "81231": {
+          "since": "2026-12-03T05:14:11.183Z",
+          "alerted": false,
+          "title": "변동성 컸던 올가을…평균기온 6년 연속 평년 웃돌아"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-03T04:44:14.718Z",
     "dsstore": {
       "ok": true,
@@ -1292,32 +1329,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0.02822395594309316,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-02T05:14:08.640Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1492,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1051,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2112,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
       "koArticles": {}
     }
   }
