@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T16:44:20.520Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1603,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1141,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2045,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-04T16:14:15.701Z",
     "dsstore": {
       "ok": true,
@@ -1275,38 +1301,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-03T16:44:12.075Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1380,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1020,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2479,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03161196911196911,
-      "koArticles": {
-        "81233": {
-          "since": "2026-12-03T06:14:13.333Z",
-          "alerted": true,
-          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
-        }
-      }
     }
   }
 ]
