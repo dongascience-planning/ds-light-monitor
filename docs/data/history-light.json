@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-04T02:44:12.888Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1300,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 950,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2063,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05911919578745811,
+      "koArticles": {
+        "81250": {
+          "since": "2026-12-04T02:44:12.804Z",
+          "alerted": false,
+          "title": "반도체로 구현한 '전자 DNA'…저장·연산·암호화까지 수행"
+        },
+        "81251": {
+          "since": "2026-12-04T02:44:12.804Z",
+          "alerted": false,
+          "title": "열 받으면 '지문' 드러나는 특수 소재…AI도 속인다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-04T02:14:07.556Z",
     "dsstore": {
       "ok": true,
@@ -1389,85 +1426,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-03T02:44:09.719Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1638,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1097,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2174,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0801045875921084,
-      "koArticles": {
-        "81152": {
-          "since": "2026-12-03T02:44:09.651Z",
-          "alerted": false,
-          "title": "[사이언스얼라이브2026] ①'휴대전화 전자파와 암' 오해 가능성, QnA로 풀었다"
-        },
-        "81226": {
-          "since": "2026-12-03T02:44:09.651Z",
-          "alerted": false,
-          "title": "우주청 2027년 예산 1조6251억원…올해보다 45.1% 증액"
-        },
-        "81228": {
-          "since": "2026-12-03T02:44:09.651Z",
-          "alerted": false,
-          "title": "전력반도체 소재 생산 기술 첫 수출…요르단 원자로에 적용"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T02:14:16.692Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1637,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1069,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2566,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05347091932457786,
-      "koArticles": {
-        "81222": {
-          "since": "2026-12-03T02:14:16.614Z",
-          "alerted": false,
-          "title": "원안위 2027년 예산 3079억원…비경수형 SMR 규제 구축에 80억원"
-        },
-        "81225": {
-          "since": "2026-12-03T02:14:16.614Z",
-          "alerted": false,
-          "title": "비타민 C 녹인 물에 햇빛 비춰 수소 만든다"
-        }
-      }
     }
   }
 ]
