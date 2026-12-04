@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T04:44:15.497Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1493,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 932,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1779,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-04T04:14:16.649Z",
     "dsstore": {
       "ok": true,
@@ -1406,32 +1432,6 @@
           "title": "변동성 컸던 올가을…평균기온 6년 연속 평년 웃돌아"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-03T04:44:14.718Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1335,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 923,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1999,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
