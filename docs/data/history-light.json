@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T14:14:14.401Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1061,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 934,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1991,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-04T13:44:09.177Z",
     "dsstore": {
       "ok": true,
@@ -1292,70 +1318,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1776,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030801786973900777,
-      "koArticles": {
-        "81233": {
-          "since": "2026-12-03T06:14:13.333Z",
-          "alerted": true,
-          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T14:14:12.125Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1808,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1418,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2544,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030801786973900777,
-      "koArticles": {
-        "81233": {
-          "since": "2026-12-03T06:14:13.333Z",
-          "alerted": true,
-          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T13:44:21.651Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1241,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1043,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2008,
       "slow": false,
       "imgBroken": false
     },
