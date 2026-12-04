@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T01:14:11.194Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1253,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 783,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2218,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-04T00:44:10.241Z",
     "dsstore": {
       "ok": true,
@@ -1452,38 +1478,6 @@
           "since": "2026-12-03T01:14:15.177Z",
           "alerted": false,
           "title": "전공의 12월 수련수당 40% 삭감…의료계, 예산 추계 실패 비판"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T00:44:12.063Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1151,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 850,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1714,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030138921591711797,
-      "koArticles": {
-        "81217": {
-          "since": "2026-12-03T00:44:11.948Z",
-          "alerted": false,
-          "title": "[삶 지키는 과학] ⑨돌발홍수 피해·블랙아이스 사고, 과학기술로 막는다"
         }
       }
     }
