@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-04T05:44:11.008Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1399,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1297,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2356,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.09084473808400188,
+      "koArticles": {
+        "81254": {
+          "since": "2026-12-04T05:44:10.920Z",
+          "alerted": false,
+          "title": "레미콘 공장 세척수에 이산화탄소 저장… 레미콘 1㎥당 약 1.7kg"
+        },
+        "81256": {
+          "since": "2026-12-04T05:44:10.920Z",
+          "alerted": false,
+          "title": "화재 위험 낮추는 전고체전지 난제 풀 신개념 전해질"
+        },
+        "81257": {
+          "since": "2026-12-04T05:44:10.920Z",
+          "alerted": false,
+          "title": "12월인데 덥다?\"…\"30여년간 처음 보는 '슈퍼 엘니뇨'\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-04T05:14:08.674Z",
     "dsstore": {
       "ok": true,
@@ -1382,80 +1424,6 @@
           "since": "2026-12-03T06:14:13.333Z",
           "alerted": false,
           "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T05:44:11.992Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1461,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1223,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2391,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0552046783625731,
-      "koArticles": {
-        "81230": {
-          "since": "2026-12-03T05:44:11.915Z",
-          "alerted": false,
-          "title": "\"유전자 통째로 갈아 끼우는 시대 온다\""
-        },
-        "81232": {
-          "since": "2026-12-03T05:44:11.915Z",
-          "alerted": false,
-          "title": "\"인재 양성·연구 방식 근본적 재설계\"…포스텍 개교 40주년"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T05:14:11.238Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1545,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 2414,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2191,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05500116036203295,
-      "koArticles": {
-        "81229": {
-          "since": "2026-12-03T05:14:11.183Z",
-          "alerted": false,
-          "title": "숨죽인 휴면 블랙홀 23개 찾았다…최대규모 '우리은하 지도' 공개"
-        },
-        "81231": {
-          "since": "2026-12-03T05:14:11.183Z",
-          "alerted": false,
-          "title": "변동성 컸던 올가을…평균기온 6년 연속 평년 웃돌아"
         }
       }
     }
