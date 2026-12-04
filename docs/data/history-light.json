@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T02:14:07.556Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1377,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 938,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1939,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-04T01:44:13.621Z",
     "dsstore": {
       "ok": true,
@@ -1440,38 +1466,6 @@
           "since": "2026-12-03T02:14:16.614Z",
           "alerted": false,
           "title": "비타민 C 녹인 물에 햇빛 비춰 수소 만든다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T01:44:28.862Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1815,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1294,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2519,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.026413345690454126,
-      "koArticles": {
-        "81221": {
-          "since": "2026-12-03T01:44:28.797Z",
-          "alerted": false,
-          "title": "과기정통부 내년 예산 29조7290억…신규 기초연구 예산 소폭 증가"
         }
       }
     }
