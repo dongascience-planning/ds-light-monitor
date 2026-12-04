@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T00:14:20.738Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1436,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 958,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1786,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-03T23:44:12.863Z",
     "dsstore": {
       "ok": true,
@@ -1434,32 +1460,6 @@
           "title": "[삶 지키는 과학] ⑨돌발홍수 피해·블랙아이스 사고, 과학기술로 막는다"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-03T00:14:10.517Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1388,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 832,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1727,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
