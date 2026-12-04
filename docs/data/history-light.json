@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-04T20:14:13.775Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1313,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1091,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1886,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-04T19:44:08.974Z",
     "dsstore": {
       "ok": true,
@@ -1268,58 +1294,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1997,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-03T20:14:09.450Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1391,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1114,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2513,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-03T19:44:16.547Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1369,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 962,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1807,
       "slow": false,
       "imgBroken": false
     },
