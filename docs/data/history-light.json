@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-04T07:44:09.873Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1736,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1115,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2239,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02962792834175471,
+      "koArticles": {
+        "81260": {
+          "since": "2026-12-04T07:14:08.614Z",
+          "alerted": false,
+          "title": "中 연구팀, 범용 초전도 양자컴 구현 '이정표' 세웠다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-04T07:14:08.700Z",
     "dsstore": {
       "ok": true,
@@ -1380,70 +1412,6 @@
           "since": "2026-12-03T08:14:06.972Z",
           "alerted": false,
           "title": "식물이 면역 신호 감지하는 원리 분자 수준에서 규명"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T07:44:09.747Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1478,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1035,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1849,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0587693016824153,
-      "koArticles": {
-        "81233": {
-          "since": "2026-12-03T06:14:13.333Z",
-          "alerted": false,
-          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-03T07:14:11.658Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1742,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1133,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2229,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03024705610713461,
-      "koArticles": {
-        "81233": {
-          "since": "2026-12-03T06:14:13.333Z",
-          "alerted": false,
-          "title": "도시 까마귀는 언제 예민해질까…시민이 함께한 생태 연구"
         }
       }
     }
