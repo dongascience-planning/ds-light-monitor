@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-05T03:14:15.190Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1356,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 928,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1878,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-05T02:44:13.084Z",
     "dsstore": {
       "ok": true,
@@ -1247,38 +1273,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-04T03:14:10.802Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1420,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1001,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2059,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029026885557934808,
-      "koArticles": {
-        "81251": {
-          "since": "2026-12-04T02:44:12.804Z",
-          "alerted": false,
-          "title": "열 받으면 '지문' 드러나는 특수 소재…AI도 속인다"
-        }
-      }
     }
   }
 ]
