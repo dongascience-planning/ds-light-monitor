@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-05T02:44:13.084Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1109,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 980,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1772,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-05T02:14:09.647Z",
     "dsstore": {
       "ok": true,
@@ -1247,43 +1273,6 @@
       "untranslated": false,
       "ratio": 0.029026885557934808,
       "koArticles": {
-        "81251": {
-          "since": "2026-12-04T02:44:12.804Z",
-          "alerted": false,
-          "title": "열 받으면 '지문' 드러나는 특수 소재…AI도 속인다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-04T02:44:12.888Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1300,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 950,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2063,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05911919578745811,
-      "koArticles": {
-        "81250": {
-          "since": "2026-12-04T02:44:12.804Z",
-          "alerted": false,
-          "title": "반도체로 구현한 '전자 DNA'…저장·연산·암호화까지 수행"
-        },
         "81251": {
           "since": "2026-12-04T02:44:12.804Z",
           "alerted": false,
