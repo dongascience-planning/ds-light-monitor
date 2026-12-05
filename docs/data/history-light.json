@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-05T05:14:08.775Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1393,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1239,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2469,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-05T04:44:16.388Z",
     "dsstore": {
       "ok": true,
@@ -1247,32 +1273,6 @@
           "title": "12월인데 덥다?\"…\"30여년간 처음 보는 '슈퍼 엘니뇨'\""
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-04T05:14:08.674Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1632,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1131,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2316,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
