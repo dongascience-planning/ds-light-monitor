@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-05T07:44:11.453Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1567,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1110,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2288,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-05T07:14:09.023Z",
     "dsstore": {
       "ok": true,
@@ -1219,38 +1245,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-04T07:44:09.873Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1736,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1115,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2239,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02962792834175471,
-      "koArticles": {
-        "81260": {
-          "since": "2026-12-04T07:14:08.614Z",
-          "alerted": false,
-          "title": "中 연구팀, 범용 초전도 양자컴 구현 '이정표' 세웠다"
-        }
-      }
     }
   }
 ]
