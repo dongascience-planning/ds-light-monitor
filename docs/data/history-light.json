@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-05T07:14:09.023Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1079,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 867,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1719,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-05T06:44:15.011Z",
     "dsstore": {
       "ok": true,
@@ -1212,38 +1238,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2239,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02962792834175471,
-      "koArticles": {
-        "81260": {
-          "since": "2026-12-04T07:14:08.614Z",
-          "alerted": false,
-          "title": "中 연구팀, 범용 초전도 양자컴 구현 '이정표' 세웠다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-04T07:14:08.700Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1538,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1124,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2473,
       "slow": false,
       "imgBroken": false
     },
