@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-05T05:44:09.569Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1444,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 878,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1908,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-05T05:14:08.775Z",
     "dsstore": {
       "ok": true,
@@ -1231,48 +1257,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-04T05:44:11.008Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1399,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1297,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2356,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.09084473808400188,
-      "koArticles": {
-        "81254": {
-          "since": "2026-12-04T05:44:10.920Z",
-          "alerted": false,
-          "title": "레미콘 공장 세척수에 이산화탄소 저장… 레미콘 1㎥당 약 1.7kg"
-        },
-        "81256": {
-          "since": "2026-12-04T05:44:10.920Z",
-          "alerted": false,
-          "title": "화재 위험 낮추는 전고체전지 난제 풀 신개념 전해질"
-        },
-        "81257": {
-          "since": "2026-12-04T05:44:10.920Z",
-          "alerted": false,
-          "title": "12월인데 덥다?\"…\"30여년간 처음 보는 '슈퍼 엘니뇨'\""
-        }
-      }
     }
   }
 ]
