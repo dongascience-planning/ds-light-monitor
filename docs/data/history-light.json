@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-06T05:14:08.750Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1346,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 962,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1911,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.024865919063871283,
+      "koArticles": {
+        "81272": {
+          "since": "2026-12-06T05:14:08.676Z",
+          "alerted": false,
+          "title": "[과기원NOW] GIST, '제2회 AI&CT 융합 연구의 현재와 미래' 포럼 개최"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-06T04:44:09.683Z",
     "dsstore": {
       "ok": true,
@@ -1230,58 +1262,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1908,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T05:14:08.775Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1393,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1239,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2469,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T04:44:16.388Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 2013,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1173,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2617,
       "slow": false,
       "imgBroken": false
     },
