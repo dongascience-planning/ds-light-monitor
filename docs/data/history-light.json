@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-06T03:44:08.536Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1436,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1111,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2123,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.029404557706444498,
+      "koArticles": {
+        "81270": {
+          "since": "2026-12-06T03:44:08.452Z",
+          "alerted": false,
+          "title": "'이산화탄소→에탄올' 생산 효율 1.9배↑ 높이는 구리 촉매"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-06T03:14:15.902Z",
     "dsstore": {
       "ok": true,
