@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-06T22:14:11.679Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1062,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1064,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1874,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.031484257871064465,
+      "koArticles": {
+        "81172": {
+          "since": "2026-12-06T22:14:11.590Z",
+          "alerted": false,
+          "title": "2025 경북 대형 산불 \"고온·건조·강풍 겹쳤다…향후 위험 기상 발생 가능성 10배 ↑\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-06T21:44:09.203Z",
     "dsstore": {
       "ok": true,
@@ -1242,32 +1274,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2299,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T22:14:08.686Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1433,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 989,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2094,
       "slow": false,
       "imgBroken": false
     },
