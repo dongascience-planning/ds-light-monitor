@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-06T09:14:09.741Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1490,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 937,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1810,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03327539111000745,
+      "koArticles": {
+        "81271": {
+          "since": "2026-12-06T09:14:09.658Z",
+          "alerted": false,
+          "title": "심장패치·세포주사…줄기세포로 심부전 치료 '청신호'"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-06T08:44:06.741Z",
     "dsstore": {
       "ok": true,
@@ -1236,58 +1268,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2064,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T09:14:09.653Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1398,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 799,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1892,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T08:44:10.363Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1351,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 937,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1917,
       "slow": false,
       "imgBroken": false
     },
