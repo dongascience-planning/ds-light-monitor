@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-06T03:14:15.902Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1611,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1119,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2225,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02853566958698373,
+      "koArticles": {
+        "81269": {
+          "since": "2026-12-06T03:14:15.815Z",
+          "alerted": false,
+          "title": "\"AI, '일반화된 푸앵카레 추측' 마지막 난제 100여년만에 풀어\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-06T02:44:07.240Z",
     "dsstore": {
       "ok": true,
@@ -1218,58 +1250,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2326,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T03:14:15.190Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1356,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 928,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1878,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-05T02:44:13.084Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1109,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 980,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1772,
       "slow": false,
       "imgBroken": false
     },
