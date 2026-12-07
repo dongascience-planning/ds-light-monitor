@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-07T02:44:26.880Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1191,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 953,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 6853,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.025731584258324926,
+      "koArticles": {
+        "81280": {
+          "since": "2026-12-07T02:44:26.833Z",
+          "alerted": false,
+          "title": "반도체에 레이저 비춰 '뇌 신경세포·시냅스' 동시 구현"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-07T02:14:12.756Z",
     "dsstore": {
       "ok": true,
@@ -1294,32 +1326,6 @@
           "title": "\"AI, '일반화된 푸앵카레 추측' 마지막 난제 100여년만에 풀어\""
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-06T02:44:07.240Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1669,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1050,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2420,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
