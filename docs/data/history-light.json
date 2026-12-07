@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-07T09:14:11.418Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1248,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 990,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2047,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.026465028355387523,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-07T08:44:09.515Z",
     "dsstore": {
       "ok": true,
@@ -1361,38 +1387,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-06T09:14:09.741Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1490,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 937,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1810,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03327539111000745,
-      "koArticles": {
-        "81271": {
-          "since": "2026-12-06T09:14:09.658Z",
-          "alerted": false,
-          "title": "심장패치·세포주사…줄기세포로 심부전 치료 '청신호'"
-        }
-      }
     }
   }
 ]
