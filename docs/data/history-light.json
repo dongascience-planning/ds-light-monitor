@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-07T04:14:08.445Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1573,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1007,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 3080,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.031265632816408206,
+      "koArticles": {
+        "81277": {
+          "since": "2026-12-07T03:14:07.386Z",
+          "alerted": false,
+          "title": "연구소기업 육성 '양보다 질'…우수·명예기업 16곳 선정"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-07T03:44:10.887Z",
     "dsstore": {
       "ok": true,
