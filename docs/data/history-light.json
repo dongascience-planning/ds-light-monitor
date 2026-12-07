@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-07T05:14:11.518Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1293,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1056,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1831,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.060652395514780834,
+      "koArticles": {
+        "81277": {
+          "since": "2026-12-07T03:14:07.386Z",
+          "alerted": true,
+          "title": "연구소기업 육성 '양보다 질'…우수·명예기업 16곳 선정"
+        },
+        "81282": {
+          "since": "2026-12-07T05:14:10.893Z",
+          "alerted": false,
+          "title": "한반도 '폭염·폭우 복합재난' 위험, 인간이 4.6배 높여"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-07T04:44:10.735Z",
     "dsstore": {
       "ok": true,
@@ -1306,38 +1343,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-06T05:14:08.750Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1346,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 962,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1911,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.024865919063871283,
-      "koArticles": {
-        "81272": {
-          "since": "2026-12-06T05:14:08.676Z",
-          "alerted": false,
-          "title": "[과기원NOW] GIST, '제2회 AI&CT 융합 연구의 현재와 미래' 포럼 개최"
-        }
-      }
     }
   }
 ]
