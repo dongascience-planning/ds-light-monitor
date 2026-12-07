@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-07T05:44:18.643Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1513,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1108,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2142,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.060941828254847646,
+      "koArticles": {
+        "81281": {
+          "since": "2026-12-07T05:44:18.543Z",
+          "alerted": false,
+          "title": "[사이언스얼라이브2026] ③\"102년 지질도, 홍보 준비하며 국민에 어떤 의미인지 고민\""
+        },
+        "81283": {
+          "since": "2026-12-07T05:44:18.543Z",
+          "alerted": false,
+          "title": "동남아 물 문제 해결 맞춤형 시스템, 한국 연구진이 개발"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-07T05:14:11.518Z",
     "dsstore": {
       "ok": true,
@@ -1310,32 +1347,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2590,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-06T05:44:11.233Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1071,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 893,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2098,
       "slow": false,
       "imgBroken": false
     },
