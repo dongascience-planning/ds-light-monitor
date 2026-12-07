@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-07T06:44:07.689Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1401,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1090,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2453,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0912003943800838,
+      "koArticles": {
+        "81285": {
+          "since": "2026-12-07T06:44:07.610Z",
+          "alerted": false,
+          "title": "우주전쟁 서막 열렸나…\"中, 우주 기반 요격 무기 첫 시험\""
+        },
+        "81286": {
+          "since": "2026-12-07T06:44:07.610Z",
+          "alerted": false,
+          "title": "혼자 사는 암환자 96.6%, 일상도 치료도 어렵다"
+        },
+        "81287": {
+          "since": "2026-12-07T06:44:07.610Z",
+          "alerted": false,
+          "title": "북미 확산 코로나 새 변이, 국내 1건 확인…\"백신·치료제 유효\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-07T06:14:10.233Z",
     "dsstore": {
       "ok": true,
@@ -1347,32 +1389,6 @@
     "dl": {
       "ok": true,
       "elapsed": 3270,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-06T06:14:11.706Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1360,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1010,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2590,
       "slow": false,
       "imgBroken": false
     },
