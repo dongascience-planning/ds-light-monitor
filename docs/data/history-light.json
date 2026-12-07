@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-07T01:44:11.598Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1457,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1067,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1996,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-07T01:14:10.379Z",
     "dsstore": {
       "ok": true,
@@ -1288,38 +1314,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-06T01:44:09.618Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1542,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1121,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2332,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02887008461921354,
-      "koArticles": {
-        "81268": {
-          "since": "2026-12-06T01:44:09.522Z",
-          "alerted": false,
-          "title": "새 코로나19 변이 '페리조브' 북미 확산…\"주의 필요\""
-        }
-      }
     }
   }
 ]
