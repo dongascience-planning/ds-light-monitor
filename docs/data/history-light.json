@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-08T08:14:09.268Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1398,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 882,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1705,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05534441805225653,
+      "koArticles": {
+        "81314": {
+          "since": "2026-12-08T08:14:09.171Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 키스트미래재단, KIST 학생연구원 33명 장학금 수여 外"
+        },
+        "81315": {
+          "since": "2026-12-08T08:14:09.171Z",
+          "alerted": false,
+          "title": "[과기원NOW] UNIST 지원 스타트업 15곳, 두 달만 50억 투자 유치 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-08T07:44:11.256Z",
     "dsstore": {
       "ok": true,
@@ -1221,43 +1258,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-07T08:14:08.271Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1520,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1159,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1916,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.054979503255365325,
-      "koArticles": {
-        "81284": {
-          "since": "2026-12-07T08:14:08.177Z",
-          "alerted": false,
-          "title": "우주정거장서 3시간 47분만에 마라톤 완주한 NASA 우주비행사"
-        },
-        "81288": {
-          "since": "2026-12-07T08:14:08.177Z",
-          "alerted": false,
-          "title": "오십견 치료에 비만약?…운동범위 늘고 관절낭 47% 얇아져"
-        }
-      }
     }
   }
 ]
