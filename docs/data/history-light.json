@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-08T02:14:09.170Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1466,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1029,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2011,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-08T01:44:10.065Z",
     "dsstore": {
       "ok": true,
@@ -1316,32 +1342,6 @@
           "title": "한국 원자로 '하나로', 프랑스 원자력 계장 기술 검증"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-07T01:44:11.598Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1457,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1067,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1996,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
