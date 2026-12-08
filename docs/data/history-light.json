@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-08T02:44:10.741Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1474,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 998,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2275,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-08T02:14:09.170Z",
     "dsstore": {
       "ok": true,
@@ -1308,38 +1334,6 @@
           "since": "2026-12-07T02:44:26.833Z",
           "alerted": false,
           "title": "반도체에 레이저 비춰 '뇌 신경세포·시냅스' 동시 구현"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-07T02:14:12.756Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1444,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 948,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2003,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02992957746478873,
-      "koArticles": {
-        "81278": {
-          "since": "2026-12-07T02:14:12.659Z",
-          "alerted": false,
-          "title": "한국 원자로 '하나로', 프랑스 원자력 계장 기술 검증"
         }
       }
     }
