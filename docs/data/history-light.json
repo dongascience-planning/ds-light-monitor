@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-08T06:14:13.741Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1525,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1090,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1896,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.030906593406593408,
+      "koArticles": {
+        "81310": {
+          "since": "2026-12-08T06:14:13.667Z",
+          "alerted": false,
+          "title": "광자 하나로 8가지 상태 표현…적은 자원으로 고차원 양자계산"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-08T05:44:10.723Z",
     "dsstore": {
       "ok": true,
@@ -1252,69 +1284,6 @@
           "since": "2026-12-07T06:44:07.610Z",
           "alerted": false,
           "title": "북미 확산 코로나 새 변이, 국내 1건 확인…\"백신·치료제 유효\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-07T06:14:10.233Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1911,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1137,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2455,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-07T05:44:18.643Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1513,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1108,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2142,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.060941828254847646,
-      "koArticles": {
-        "81281": {
-          "since": "2026-12-07T05:44:18.543Z",
-          "alerted": false,
-          "title": "[사이언스얼라이브2026] ③\"102년 지질도, 홍보 준비하며 국민에 어떤 의미인지 고민\""
-        },
-        "81283": {
-          "since": "2026-12-07T05:44:18.543Z",
-          "alerted": false,
-          "title": "동남아 물 문제 해결 맞춤형 시스템, 한국 연구진이 개발"
         }
       }
     }
