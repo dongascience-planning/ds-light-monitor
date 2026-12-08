@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-08T04:44:08.483Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1439,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1097,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2347,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02736202057998129,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-08T04:14:08.530Z",
     "dsstore": {
       "ok": true,
