@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-09T01:14:22.286Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1538,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 2080,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1858,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02304921968787515,
+      "koArticles": {
+        "81300": {
+          "since": "2026-12-08T15:14:12.082Z",
+          "alerted": true,
+          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-09T00:44:09.911Z",
     "dsstore": {
       "ok": true,
@@ -1377,32 +1409,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0.06019084903352092,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-08T01:14:11.001Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1305,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1076,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2068,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
       "koArticles": {}
     }
   }
