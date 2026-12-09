@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-09T03:14:29.300Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1306,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1046,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2231,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.022529922553391223,
+      "koArticles": {
+        "81300": {
+          "since": "2026-12-08T15:14:12.082Z",
+          "alerted": true,
+          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-09T02:44:11.796Z",
     "dsstore": {
       "ok": true,
@@ -1406,38 +1438,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-08T03:14:08.373Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1391,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1096,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2244,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030116196348114774,
-      "koArticles": {
-        "81303": {
-          "since": "2026-12-08T03:14:08.278Z",
-          "alerted": false,
-          "title": "화성 로버에 쓰인 단열재, 초소형 전자기기에 '그려 넣을까'"
-        }
-      }
     }
   }
 ]
