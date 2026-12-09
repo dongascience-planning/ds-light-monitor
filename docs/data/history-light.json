@@ -1,7 +1,27 @@
 [
   {
+    "ts": "2026-12-09T11:47:15.574Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1807,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1136,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2566,
+      "slow": false,
+      "imgBroken": false
+    }
+  },
+  {
     "ts": "2026-12-09T11:46:23.211Z",
-    "recheckPending": true,
     "dsstore": {
       "ok": true,
       "elapsed": 1722,
@@ -13,7 +33,7 @@
       "elapsed": null,
       "slow": false,
       "imgBroken": false,
-      "error": "타임아웃 (20초 초과)"
+      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
     },
     "dl": {
       "ok": true,
@@ -31,7 +51,8 @@
           "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
         }
       }
-    }
+    },
+    "runnerIssue": true
   },
   {
     "ts": "2026-12-09T11:14:29.835Z",
