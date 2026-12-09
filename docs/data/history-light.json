@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-09T01:44:32.738Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 2034,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1314,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2616,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.1111385527290689,
+      "koArticles": {
+        "81300": {
+          "since": "2026-12-08T15:14:12.082Z",
+          "alerted": true,
+          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
+        },
+        "81323": {
+          "since": "2026-12-09T01:44:32.659Z",
+          "alerted": false,
+          "title": "\"비경수형 SMR 해석코드 국산화…'웨스팅하우스' 분쟁 사례 안나오게 할 것\""
+        },
+        "81326": {
+          "since": "2026-12-09T01:44:32.659Z",
+          "alerted": false,
+          "title": "과학영재학교 서버, 재학생이 해킹…시험·입시요강 유출 의혹 '파장'"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-09T01:14:22.286Z",
     "dsstore": {
       "ok": true,
@@ -1383,32 +1425,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-08T01:44:10.065Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1691,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1177,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2523,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.06019084903352092,
       "koArticles": {}
     }
   }
