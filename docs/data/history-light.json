@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-09T08:14:13.056Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1475,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 882,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1883,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05090470446320868,
+      "koArticles": {
+        "81300": {
+          "since": "2026-12-08T15:14:12.082Z",
+          "alerted": true,
+          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
+        },
+        "81340": {
+          "since": "2026-12-09T08:14:12.937Z",
+          "alerted": false,
+          "title": "\"옛 인보사, 반전 실마리 포착…후속 임상으로 상업화 재도전\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-09T07:44:17.273Z",
     "dsstore": {
       "ok": true,
@@ -1453,43 +1490,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-08T08:14:09.268Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1398,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 882,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1705,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05534441805225653,
-      "koArticles": {
-        "81314": {
-          "since": "2026-12-08T08:14:09.171Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 키스트미래재단, KIST 학생연구원 33명 장학금 수여 外"
-        },
-        "81315": {
-          "since": "2026-12-08T08:14:09.171Z",
-          "alerted": false,
-          "title": "[과기원NOW] UNIST 지원 스타트업 15곳, 두 달만 50억 투자 유치 外"
-        }
-      }
     }
   }
 ]
