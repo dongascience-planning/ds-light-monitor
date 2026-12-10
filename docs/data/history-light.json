@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-10T07:14:44.735Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1910,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1007,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2183,
+      "slow": false,
+      "imgBroken": false
+    }
+  },
+  {
     "ts": "2026-12-10T06:44:13.810Z",
     "dsstore": {
       "ok": true,
@@ -1499,43 +1520,6 @@
           "since": "2026-12-09T07:44:17.225Z",
           "alerted": false,
           "title": "핵심 과학기술인 출입국 우대혜택 받는다…\"수속 10분만에 끝\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T07:14:09.721Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1446,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1129,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2531,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.049403341288782814,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        },
-        "81336": {
-          "since": "2026-12-09T07:14:09.647Z",
-          "alerted": false,
-          "title": "마운자로보다 7kg 더 뺀다…삼중 비만약, 내년 美 출시 전망"
         }
       }
     }
