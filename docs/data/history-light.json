@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-10T08:44:13.929Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1380,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 984,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1843,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-10T08:14:14.385Z",
     "dsstore": {
       "ok": true,
@@ -1461,43 +1487,6 @@
           "since": "2026-12-08T15:14:12.082Z",
           "alerted": true,
           "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T08:44:13.154Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1776,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1126,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2794,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.04934756820877817,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        },
-        "81339": {
-          "since": "2026-12-09T08:44:13.096Z",
-          "alerted": false,
-          "title": "\"이르면 2033년부터 국내서 연 20회 이상 로켓 발사\""
         }
       }
     }
