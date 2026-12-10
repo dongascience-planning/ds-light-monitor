@@ -1,7 +1,27 @@
 [
   {
+    "ts": "2026-12-10T19:45:14.540Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1390,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 943,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1662,
+      "slow": false,
+      "imgBroken": false
+    }
+  },
+  {
     "ts": "2026-12-10T19:44:36.871Z",
-    "recheckPending": true,
     "dsstore": {
       "ok": true,
       "elapsed": 1667,
@@ -24,7 +44,8 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
+    },
+    "runnerIssue": true
   },
   {
     "ts": "2026-12-10T19:14:10.148Z",
