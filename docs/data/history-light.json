@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-10T02:14:20.554Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1485,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1127,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2204,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.022582921665490474,
+      "koArticles": {
+        "81300": {
+          "since": "2026-12-08T15:14:12.082Z",
+          "alerted": true,
+          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-10T01:44:21.165Z",
     "dsstore": {
       "ok": true,
@@ -1562,80 +1594,6 @@
           "since": "2026-12-08T15:14:12.082Z",
           "alerted": true,
           "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T02:14:11.287Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1304,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 967,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1904,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05409914204003813,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T01:44:32.738Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 2034,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1314,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2616,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.1111385527290689,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        },
-        "81323": {
-          "since": "2026-12-09T01:44:32.659Z",
-          "alerted": false,
-          "title": "\"비경수형 SMR 해석코드 국산화…'웨스팅하우스' 분쟁 사례 안나오게 할 것\""
-        },
-        "81326": {
-          "since": "2026-12-09T01:44:32.659Z",
-          "alerted": false,
-          "title": "과학영재학교 서버, 재학생이 해킹…시험·입시요강 유출 의혹 '파장'"
         }
       }
     }
