@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-10T23:14:11.513Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1597,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 986,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2120,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.028660886319845858,
+      "koArticles": {
+        "81359": {
+          "since": "2026-12-10T23:14:11.402Z",
+          "alerted": false,
+          "title": "[사이언스얼라이브2026] \"AI데이터센터는 '물 먹는 하마'…인프라 기술 자립해야\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-10T22:44:09.240Z",
     "dsstore": {
       "ok": true,
@@ -1292,38 +1324,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1822,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.022582921665490474,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T22:44:17.151Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1584,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1057,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2047,
       "slow": false,
       "imgBroken": false
     },
