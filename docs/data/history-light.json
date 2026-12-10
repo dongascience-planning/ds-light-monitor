@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-10T06:14:25.005Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1657,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1030,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2227,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-10T05:44:08.034Z",
     "dsstore": {
       "ok": true,
@@ -1521,70 +1547,6 @@
           "since": "2026-12-09T06:44:08.846Z",
           "alerted": false,
           "title": "먹는 임신중지약 '미프지미소정' 정식 출시"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T06:14:14.882Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1240,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 981,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2138,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.022356776897997206,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T05:44:11.602Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1428,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1026,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1712,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.022356776897997206,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
         }
       }
     }
