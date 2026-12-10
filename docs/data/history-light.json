@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-10T18:44:11.962Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1227,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1085,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2192,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-10T18:14:10.606Z",
     "dsstore": {
       "ok": true,
@@ -1292,70 +1318,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2281,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0227111426543648,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T18:44:09.539Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1488,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1214,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2360,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0227111426543648,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T18:14:15.898Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1429,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 910,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2085,
       "slow": false,
       "imgBroken": false
     },
