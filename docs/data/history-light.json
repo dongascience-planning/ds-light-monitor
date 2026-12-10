@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-10T06:44:13.810Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1618,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 977,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1772,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-10T06:14:25.005Z",
     "dsstore": {
       "ok": true,
@@ -1510,43 +1536,6 @@
           "since": "2026-12-09T07:14:09.647Z",
           "alerted": false,
           "title": "마운자로보다 7kg 더 뺀다…삼중 비만약, 내년 美 출시 전망"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T06:44:08.927Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1618,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1134,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2220,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05217391304347826,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        },
-        "81334": {
-          "since": "2026-12-09T06:44:08.846Z",
-          "alerted": false,
-          "title": "먹는 임신중지약 '미프지미소정' 정식 출시"
         }
       }
     }
