@@ -1,5 +1,52 @@
 [
   {
+    "ts": "2026-12-10T09:44:09.371Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1637,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1214,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2260,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.12070302403721891,
+      "koArticles": {
+        "81354": {
+          "since": "2026-12-10T09:44:09.257Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 표준연·국립중앙과학관 '양자, 마술에 얽히다' 과학토크X마술쇼 개최 外"
+        },
+        "81355": {
+          "since": "2026-12-10T09:44:09.257Z",
+          "alerted": false,
+          "title": "[과기원NOW] AI가 쓴 댓글, 'AI 작성' 경고만으론 여론조작 대응 한계 外"
+        },
+        "81357": {
+          "since": "2026-12-10T09:44:09.257Z",
+          "alerted": false,
+          "title": "[사이언스얼라이브2026] AI가 난제를 풀어도 \"과학은 끝까지 인간의 과학\""
+        },
+        "81358": {
+          "since": "2026-12-10T09:44:09.257Z",
+          "alerted": false,
+          "title": "[사이언스얼라이브2026] \"인간이 병목\"…AI가 낸 답, 누가 검증하고 이해하나"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-10T09:14:12.898Z",
     "dsstore": {
       "ok": true,
@@ -1444,70 +1491,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0.02284626368396002,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T09:44:08.659Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1137,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 828,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1873,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.023517883390494855,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-09T09:14:15.621Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1330,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 954,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2148,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.022840827980014276,
       "koArticles": {
         "81300": {
           "since": "2026-12-08T15:14:12.082Z",
