@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-10T11:44:10.762Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1399,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1223,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2344,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-10T11:14:25.615Z",
     "dsstore": {
       "ok": true,
@@ -1471,37 +1497,5 @@
       }
     },
     "runnerIssue": true
-  },
-  {
-    "ts": "2026-12-09T11:14:29.835Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1701,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1247,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2624,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0227111426543648,
-      "koArticles": {
-        "81300": {
-          "since": "2026-12-08T15:14:12.082Z",
-          "alerted": true,
-          "title": "AI가 만든 콘텐츠 환각·편향 등 위험신호 보여준다"
-        }
-      }
-    }
   }
 ]
