@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-11T23:44:08.764Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1178,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 920,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1725,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-11T23:14:11.045Z",
     "dsstore": {
       "ok": true,
@@ -1225,38 +1251,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-10T23:44:10.134Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1561,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1097,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2343,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028081865778200855,
-      "koArticles": {
-        "81337": {
-          "since": "2026-12-10T23:44:10.038Z",
-          "alerted": false,
-          "title": "'코로나19가 남긴 배당' mRNA 백신, 암 치료로…\"韓·EU, 머리 맞대자\""
-        }
-      }
     }
   }
 ]
