@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-11T23:14:11.045Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1347,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 961,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1978,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-11T22:44:10.545Z",
     "dsstore": {
       "ok": true,
@@ -1229,38 +1255,6 @@
           "since": "2026-12-10T23:44:10.038Z",
           "alerted": false,
           "title": "'코로나19가 남긴 배당' mRNA 백신, 암 치료로…\"韓·EU, 머리 맞대자\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-10T23:14:11.513Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1597,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 986,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2120,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028660886319845858,
-      "koArticles": {
-        "81359": {
-          "since": "2026-12-10T23:14:11.402Z",
-          "alerted": false,
-          "title": "[사이언스얼라이브2026] \"AI데이터센터는 '물 먹는 하마'…인프라 기술 자립해야\""
         }
       }
     }
