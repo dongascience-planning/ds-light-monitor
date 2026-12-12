@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-12T03:14:12.429Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1461,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1269,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2561,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-12T02:44:08.372Z",
     "dsstore": {
       "ok": true,
@@ -1219,64 +1245,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-11T03:14:09.676Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1732,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1009,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2093,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-11T02:44:13.275Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1318,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 883,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1904,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030185945423810673,
-      "koArticles": {
-        "81364": {
-          "since": "2026-12-11T02:44:13.192Z",
-          "alerted": false,
-          "title": "인수공통감염병 감염 경로 미리 찾는 '미니 장기' 개발"
-        }
-      }
     }
   }
 ]
