@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-13T03:14:28.307Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1366,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 777,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1904,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03168469860896445,
+      "koArticles": {
+        "81380": {
+          "since": "2026-12-13T03:14:28.260Z",
+          "alerted": false,
+          "title": "수전해 소모 전력 낮춘 철 기반 촉매"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-13T02:44:07.299Z",
     "dsstore": {
       "ok": true,
@@ -1224,32 +1256,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1991,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-12T03:14:12.429Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1461,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1269,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2561,
       "slow": false,
       "imgBroken": false
     },
