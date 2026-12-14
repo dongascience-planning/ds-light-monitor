@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-14T01:44:13.700Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1636,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1190,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2349,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-14T01:14:31.724Z",
     "dsstore": {
       "ok": true,
@@ -1211,32 +1237,6 @@
           "title": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-13T01:44:08.713Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1328,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 934,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1973,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
