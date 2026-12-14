@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-14T01:14:31.724Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1634,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1035,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2284,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-14T00:44:29.020Z",
     "dsstore": {
       "ok": true,
@@ -1211,38 +1237,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-13T01:14:08.890Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1948,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1158,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2119,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03318641431164117,
-      "koArticles": {
-        "81371": {
-          "since": "2026-12-13T01:14:08.842Z",
-          "alerted": false,
-          "title": "[표지로 읽는 과학] 원유 독성물질 분해하는 박테리아 효소 원리"
-        }
-      }
     }
   }
 ]
