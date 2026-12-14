@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-14T08:14:08.355Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1329,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1047,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2129,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02969814995131451,
+      "koArticles": {
+        "81398": {
+          "since": "2026-12-14T08:14:08.273Z",
+          "alerted": false,
+          "title": "차세대 양자내성암호 취약점 발견…\"보안기술이 해킹 도와\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-14T07:44:22.680Z",
     "dsstore": {
       "ok": true,
@@ -1195,32 +1227,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2151,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-13T08:14:07.349Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1631,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1027,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2261,
       "slow": false,
       "imgBroken": false
     },
