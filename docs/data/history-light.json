@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-14T02:44:31.013Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1336,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1206,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2146,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0293896006028636,
+      "koArticles": {
+        "81388": {
+          "since": "2026-12-14T02:44:30.972Z",
+          "alerted": false,
+          "title": "빛·초음파 합친 영상기술 '투명 초음파' 쓰임새 주목"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-14T02:14:10.535Z",
     "dsstore": {
       "ok": true,
@@ -1211,32 +1243,6 @@
           "title": "수전해 소모 전력 낮춘 철 기반 촉매"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-13T02:44:07.299Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1032,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 842,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1708,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
