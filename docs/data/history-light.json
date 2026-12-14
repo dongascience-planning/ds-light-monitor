@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-14T05:44:18.464Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1538,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 984,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2006,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.06469547637098812,
+      "koArticles": {
+        "81389": {
+          "since": "2026-12-14T05:44:18.383Z",
+          "alerted": false,
+          "title": "석탄화력발전소서 버려지는 '탈황석고'에 이산화탄소 저장"
+        },
+        "81392": {
+          "since": "2026-12-14T05:44:18.383Z",
+          "alerted": false,
+          "title": "치명적인 마약류 '펜타닐', 100경분의 1몰 농도도 잡아낸다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-14T05:14:10.126Z",
     "dsstore": {
       "ok": true,
@@ -1204,32 +1241,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2471,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-13T05:44:07.506Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1623,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1103,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2174,
       "slow": false,
       "imgBroken": false
     },
