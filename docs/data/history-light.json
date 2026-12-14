@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-14T02:14:10.535Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1611,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1086,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2057,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02964824120603015,
+      "koArticles": {
+        "81387": {
+          "since": "2026-12-14T02:14:10.445Z",
+          "alerted": false,
+          "title": "가상현실에 내 손 구현하는 데 '3초'…손 아바타 만드는 '인스턴트핸드'"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-14T01:44:13.700Z",
     "dsstore": {
       "ok": true,
@@ -1205,38 +1237,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-13T02:14:11.362Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1446,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 885,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1756,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027239392352016764,
-      "koArticles": {
-        "81379": {
-          "since": "2026-12-13T02:14:11.281Z",
-          "alerted": false,
-          "title": "12월 첫 주 독감 입원환자 7년 만에 '최다'…65세 이상이 68.4%"
-        }
-      }
     }
   }
 ]
