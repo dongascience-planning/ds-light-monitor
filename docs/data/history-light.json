@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-14T22:44:07.218Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1358,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 929,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1976,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-14T22:14:12.450Z",
     "dsstore": {
       "ok": true,
@@ -1244,38 +1270,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-13T22:44:07.987Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1157,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 883,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1983,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028911995942176007,
-      "koArticles": {
-        "81333": {
-          "since": "2026-12-13T22:44:07.912Z",
-          "alerted": false,
-          "title": "김현민 대한수학회 차기 회장 \"AI 시대, 기초수학과 인재 양성 뒷받침돼야\""
-        }
-      }
     }
   }
 ]
