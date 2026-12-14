@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-14T00:44:29.020Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1331,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 888,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2016,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-14T00:14:07.716Z",
     "dsstore": {
       "ok": true,
@@ -1217,58 +1243,6 @@
           "title": "[표지로 읽는 과학] 원유 독성물질 분해하는 박테리아 효소 원리"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-13T00:44:07.396Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1349,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1179,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2395,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-13T00:14:22.055Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1691,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1038,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2362,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
