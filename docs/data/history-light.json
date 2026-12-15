@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-15T09:44:12.024Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1446,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1197,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2097,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03221153846153846,
+      "koArticles": {
+        "81415": {
+          "since": "2026-12-15T09:14:09.711Z",
+          "alerted": false,
+          "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우선\" 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-15T09:14:09.791Z",
     "dsstore": {
       "ok": true,
@@ -1252,58 +1284,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1784,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T09:44:08.248Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1705,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1033,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2245,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T09:14:18.011Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1428,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1043,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1864,
       "slow": false,
       "imgBroken": false
     },
