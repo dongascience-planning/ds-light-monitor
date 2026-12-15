@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-15T03:14:10.114Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1423,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1045,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1971,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.025970987365465607,
+      "koArticles": {
+        "81406": {
+          "since": "2026-12-15T03:14:10.062Z",
+          "alerted": false,
+          "title": "극자외선 출력 36배 높여 반도체 결함 더 빨리 찾는다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-15T02:44:07.212Z",
     "dsstore": {
       "ok": true,
@@ -1238,64 +1270,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T03:14:09.568Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1504,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1068,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2014,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T02:44:31.013Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1336,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1206,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2146,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0293896006028636,
-      "koArticles": {
-        "81388": {
-          "since": "2026-12-14T02:44:30.972Z",
-          "alerted": false,
-          "title": "빛·초음파 합친 영상기술 '투명 초음파' 쓰임새 주목"
-        }
-      }
     }
   }
 ]
