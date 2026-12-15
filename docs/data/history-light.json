@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-15T06:14:13.156Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1766,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1164,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2018,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.058637469586374696,
+      "koArticles": {
+        "81409": {
+          "since": "2026-12-15T06:14:13.091Z",
+          "alerted": false,
+          "title": "\"지하 깊은 곳 물, 한반도 화산 형성에 영향\""
+        },
+        "81410": {
+          "since": "2026-12-15T06:14:13.091Z",
+          "alerted": false,
+          "title": "韓 연구팀, 국내 반도체 공정 기술로 광자 기반 양자컴 칩 개발"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-15T05:44:10.361Z",
     "dsstore": {
       "ok": true,
@@ -1265,43 +1302,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T05:44:18.464Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1538,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 984,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2006,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.06469547637098812,
-      "koArticles": {
-        "81389": {
-          "since": "2026-12-14T05:44:18.383Z",
-          "alerted": false,
-          "title": "석탄화력발전소서 버려지는 '탈황석고'에 이산화탄소 저장"
-        },
-        "81392": {
-          "since": "2026-12-14T05:44:18.383Z",
-          "alerted": false,
-          "title": "치명적인 마약류 '펜타닐', 100경분의 1몰 농도도 잡아낸다"
-        }
-      }
     }
   }
 ]
