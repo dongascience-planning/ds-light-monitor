@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-15T19:14:09.875Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1641,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1011,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2092,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-15T18:44:20.213Z",
     "dsstore": {
       "ok": true,
@@ -1301,32 +1327,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2216,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T18:44:23.481Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1879,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1063,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2791,
       "slow": false,
       "imgBroken": false
     },
