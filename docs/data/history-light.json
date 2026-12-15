@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-15T08:44:54.211Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1614,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1089,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2184,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-15T08:14:10.137Z",
     "dsstore": {
       "ok": true,
@@ -1248,48 +1274,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T08:44:10.376Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1678,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1018,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2178,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.08495145631067962,
-      "koArticles": {
-        "81399": {
-          "since": "2026-12-14T08:44:10.250Z",
-          "alerted": false,
-          "title": "오늘 밤 11시 쌍둥이자리 유성우 절정…시간 당 최다 150개"
-        },
-        "81400": {
-          "since": "2026-12-14T08:44:10.250Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 과기정통부 '모두의 AI' 출시 행사 개최 外"
-        },
-        "81401": {
-          "since": "2026-12-14T08:44:10.250Z",
-          "alerted": false,
-          "title": "[과기원NOW] KAIST, 무음극 리튬금속전지 수명·밀도 높여 外"
-        }
-      }
     }
   }
 ]
