@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-15T11:14:16.716Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1583,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1238,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2164,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.051583493282149714,
+      "koArticles": {
+        "81417": {
+          "since": "2026-12-15T11:14:16.628Z",
+          "alerted": false,
+          "title": "[과기원NOW] GIST, '청년 예술가와 함께하는 메이커톤' 개최 外"
+        },
+        "81418": {
+          "since": "2026-12-15T11:14:16.628Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 우주청, 국제 거대전파망원경 'SKA' 겨울 워크숍 개최 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-15T10:44:10.087Z",
     "dsstore": {
       "ok": true,
@@ -1258,32 +1295,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2275,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-14T11:14:16.498Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1610,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 978,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1890,
       "slow": false,
       "imgBroken": false
     },
