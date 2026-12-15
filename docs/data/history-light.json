@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-15T06:44:10.481Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1380,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1064,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2216,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-15T06:14:13.156Z",
     "dsstore": {
       "ok": true,
@@ -1276,32 +1302,6 @@
           "title": "심근경색·뇌졸중 발생 줄었지만…뇌졸중 치명률은 상승"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-14T06:44:09.183Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1416,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 962,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1928,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
