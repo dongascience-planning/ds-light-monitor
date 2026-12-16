@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-16T06:44:28.834Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1625,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 990,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2113,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-16T06:14:11.002Z",
     "dsstore": {
       "ok": true,
@@ -1282,69 +1308,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-15T06:44:10.481Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1380,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1064,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2216,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-15T06:14:13.156Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1766,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1164,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2018,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.058637469586374696,
-      "koArticles": {
-        "81409": {
-          "since": "2026-12-15T06:14:13.091Z",
-          "alerted": false,
-          "title": "\"지하 깊은 곳 물, 한반도 화산 형성에 영향\""
-        },
-        "81410": {
-          "since": "2026-12-15T06:14:13.091Z",
-          "alerted": false,
-          "title": "韓 연구팀, 국내 반도체 공정 기술로 광자 기반 양자컴 칩 개발"
-        }
-      }
     }
   }
 ]
