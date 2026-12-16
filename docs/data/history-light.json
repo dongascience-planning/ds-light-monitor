@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-16T05:14:11.817Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1268,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 859,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1800,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02857142857142857,
+      "koArticles": {
+        "81431": {
+          "since": "2026-12-16T05:14:11.737Z",
+          "alerted": false,
+          "title": "\"폭염으로 '응급실 입원비' 2030년대 후반 최대 645억\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-16T04:44:15.156Z",
     "dsstore": {
       "ok": true,
@@ -1287,32 +1319,6 @@
           "title": "\"통증 읽고 이해하는 AI, 언젠가 구현\""
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-15T05:14:12.703Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1469,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 943,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1985,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
