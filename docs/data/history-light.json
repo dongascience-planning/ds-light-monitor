@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-16T08:14:32.803Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1384,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 901,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1800,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03289780681287914,
+      "koArticles": {
+        "81439": {
+          "since": "2026-12-16T08:14:32.745Z",
+          "alerted": false,
+          "title": "오세철 삼성물산 고문, 한국공학한림원 회장 선출…\"공학 싱크탱크 기능 강화\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-16T07:44:10.020Z",
     "dsstore": {
       "ok": true,
@@ -1275,58 +1307,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2184,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-15T08:14:10.137Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1672,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1188,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2963,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-15T07:44:14.590Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1413,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1303,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2429,
       "slow": false,
       "imgBroken": false
     },
