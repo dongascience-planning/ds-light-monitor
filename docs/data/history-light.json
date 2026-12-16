@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-16T05:44:28.560Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1014,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 813,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1781,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02611150317572336,
+      "koArticles": {
+        "81433": {
+          "since": "2026-12-16T05:44:28.478Z",
+          "alerted": false,
+          "title": "전공의 시급 평균 1만2716원…간호사 73% 수준"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-16T05:14:11.817Z",
     "dsstore": {
       "ok": true,
@@ -1285,38 +1317,6 @@
           "since": "2026-12-15T06:14:13.091Z",
           "alerted": false,
           "title": "韓 연구팀, 국내 반도체 공정 기술로 광자 기반 양자컴 칩 개발"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-15T05:44:10.361Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1527,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 991,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2167,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029167654730851315,
-      "koArticles": {
-        "81408": {
-          "since": "2026-12-15T05:44:10.284Z",
-          "alerted": false,
-          "title": "\"통증 읽고 이해하는 AI, 언젠가 구현\""
         }
       }
     }
