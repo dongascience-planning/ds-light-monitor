@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-16T09:44:15.972Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1267,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1007,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2103,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.028637413394919167,
+      "koArticles": {
+        "81441": {
+          "since": "2026-12-16T09:14:08.703Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 과기정통부, 2026 과학기술문화 컨퍼런스 개최 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-16T09:14:08.787Z",
     "dsstore": {
       "ok": true,
@@ -1287,38 +1319,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-15T09:44:12.024Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1446,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1197,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2097,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03221153846153846,
-      "koArticles": {
-        "81415": {
-          "since": "2026-12-15T09:14:09.711Z",
-          "alerted": false,
-          "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우선\" 外"
-        }
-      }
     }
   }
 ]
