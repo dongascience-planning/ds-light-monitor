@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-16T09:14:08.787Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1380,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 868,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1800,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.08263673274420827,
+      "koArticles": {
+        "81441": {
+          "since": "2026-12-16T09:14:08.703Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 과기정통부, 2026 과학기술문화 컨퍼런스 개최 外"
+        },
+        "81442": {
+          "since": "2026-12-16T09:14:08.703Z",
+          "alerted": false,
+          "title": "[과기원NOW] UNIST, 제철소 폐가스로 과산화수소·탄산염 동시 생산 外"
+        },
+        "81443": {
+          "since": "2026-12-16T09:14:08.703Z",
+          "alerted": false,
+          "title": "[의학바이오게시판] 셀트리온, 주사형 자가면역 신약후보 비임상 결과 공개 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-16T08:44:12.562Z",
     "dsstore": {
       "ok": true,
@@ -1277,69 +1319,6 @@
           "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우선\" 外"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-15T09:14:09.791Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1754,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1142,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2329,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.06364301389904901,
-      "koArticles": {
-        "81413": {
-          "since": "2026-12-15T09:14:09.711Z",
-          "alerted": false,
-          "title": "리튬이온 확산 성능 28.4% 높인 배터리용 젤 전해질"
-        },
-        "81415": {
-          "since": "2026-12-15T09:14:09.711Z",
-          "alerted": false,
-          "title": "[의학바이오게시판] \"비만약으로 소비되는 마운자로, 당뇨 급여화가 우선\" 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-15T08:44:54.211Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1614,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1089,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2184,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
