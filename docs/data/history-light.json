@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-16T02:44:07.657Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1603,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1088,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2140,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-16T02:14:10.957Z",
     "dsstore": {
       "ok": true,
@@ -1293,32 +1319,6 @@
           "title": "극자외선 출력 36배 높여 반도체 결함 더 빨리 찾는다"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-15T02:44:07.212Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1445,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1096,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1861,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
