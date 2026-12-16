@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-16T01:44:13.183Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1638,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1288,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2198,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-16T01:14:11.821Z",
     "dsstore": {
       "ok": true,
@@ -1288,32 +1314,6 @@
           "title": "암 잡는 T세포 전투력 비밀은 '세포 속 구름다리'"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-15T01:44:08.190Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1319,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 916,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2029,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
