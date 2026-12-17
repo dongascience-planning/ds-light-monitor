@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-17T05:14:12.198Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1533,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1084,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2194,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-17T04:44:07.932Z",
     "dsstore": {
       "ok": true,
@@ -1302,64 +1328,6 @@
           "title": "전공의 시급 평균 1만2716원…간호사 73% 수준"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-16T05:14:11.817Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1268,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 859,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1800,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02857142857142857,
-      "koArticles": {
-        "81431": {
-          "since": "2026-12-16T05:14:11.737Z",
-          "alerted": false,
-          "title": "\"폭염으로 '응급실 입원비' 2030년대 후반 최대 645억\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-16T04:44:15.156Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1746,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1213,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2155,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
