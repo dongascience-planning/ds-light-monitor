@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-17T07:45:21.675Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1455,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1013,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2558,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03125728947982272,
+      "koArticles": {
+        "81458": {
+          "since": "2026-12-17T07:45:21.594Z",
+          "alerted": false,
+          "title": "한화 독자 발사체 2028년 첫 발사 추진…\"발사체는 연구개발품 아닌 제품\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-17T07:14:21.410Z",
     "dsstore": {
       "ok": true,
@@ -1318,32 +1350,6 @@
           "title": "오세철 삼성물산 고문, 한국공학한림원 회장 선출…\"공학 싱크탱크 기능 강화\""
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-16T07:44:10.020Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1914,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1127,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2348,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
