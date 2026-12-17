@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-17T10:14:31.021Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1606,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1039,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2036,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.031076066790352505,
+      "koArticles": {
+        "81458": {
+          "since": "2026-12-17T07:45:21.594Z",
+          "alerted": true,
+          "title": "한화 독자 발사체 2028년 첫 발사 추진…\"발사체는 연구개발품 아닌 제품\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-17T09:44:08.395Z",
     "dsstore": {
       "ok": true,
@@ -1325,64 +1357,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T10:14:24.299Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1932,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1115,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2674,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T09:44:15.972Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1267,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1007,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2103,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028637413394919167,
-      "koArticles": {
-        "81441": {
-          "since": "2026-12-16T09:14:08.703Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 과기정통부, 2026 과학기술문화 컨퍼런스 개최 外"
-        }
-      }
     }
   }
 ]
