@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-17T09:44:08.395Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1417,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 998,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2118,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0558303886925795,
+      "koArticles": {
+        "81457": {
+          "since": "2026-12-17T09:44:08.305Z",
+          "alerted": false,
+          "title": "[의학바이오게시판] JW중외제약, 우주의학 프로젝트 참여…AI 신약개발 추진"
+        },
+        "81458": {
+          "since": "2026-12-17T07:45:21.594Z",
+          "alerted": false,
+          "title": "한화 독자 발사체 2028년 첫 발사 추진…\"발사체는 연구개발품 아닌 제품\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-17T09:14:08.899Z",
     "dsstore": {
       "ok": true,
