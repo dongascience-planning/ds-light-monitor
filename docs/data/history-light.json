@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-17T06:14:17.701Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1648,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1090,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2299,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.026995846792801106,
+      "koArticles": {
+        "81456": {
+          "since": "2026-12-17T05:44:15.201Z",
+          "alerted": false,
+          "title": "강릉 가뭄 해갈·치매 치료 후보물질 개발…출연연 우수연구자 82명 포상"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-17T05:44:15.311Z",
     "dsstore": {
       "ok": true,
@@ -1312,64 +1344,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T06:14:11.002Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1367,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 908,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1670,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T05:44:28.560Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1014,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 813,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1781,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02611150317572336,
-      "koArticles": {
-        "81433": {
-          "since": "2026-12-16T05:44:28.478Z",
-          "alerted": false,
-          "title": "전공의 시급 평균 1만2716원…간호사 73% 수준"
-        }
-      }
     }
   }
 ]
