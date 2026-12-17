@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-17T00:44:10.250Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1384,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 962,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1890,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-17T00:14:08.880Z",
     "dsstore": {
       "ok": true,
@@ -1276,64 +1302,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T00:44:09.714Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1279,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 945,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1964,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T00:14:26.866Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1693,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1150,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2542,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030802292263610316,
-      "koArticles": {
-        "81416": {
-          "since": "2026-12-16T00:14:26.811Z",
-          "alerted": false,
-          "title": "월경불순 겪는 여성, 장내 미생물 다양성 낮고 체질량지수 높다"
-        }
-      }
     }
   }
 ]
