@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-17T01:44:12.638Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1409,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1095,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2024,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05599259602036094,
+      "koArticles": {
+        "81447": {
+          "since": "2026-12-17T01:44:12.547Z",
+          "alerted": false,
+          "title": "\"누구더라\" 기억 혼선 줄이는 '어린 신경세포' 원리 규명"
+        },
+        "81448": {
+          "since": "2026-12-17T01:44:12.547Z",
+          "alerted": false,
+          "title": "수출용신형연구로 원자로 건물 축조 완료…2027년 12월 준공 목표"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-17T01:14:08.201Z",
     "dsstore": {
       "ok": true,
@@ -1276,58 +1313,6 @@
           "title": "KAIST 나노종합기술원장에 조태제 성균관대 산학교수"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-16T01:44:13.183Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1638,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1288,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2198,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-16T01:14:11.821Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1156,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1049,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1912,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
