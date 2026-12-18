@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-18T01:44:07.424Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1766,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 962,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2145,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0261090573012939,
+      "koArticles": {
+        "81468": {
+          "since": "2026-12-18T01:14:07.859Z",
+          "alerted": false,
+          "title": "[스페이스버드2] ⑱ \"나도 우주에서 일할 수 있을까\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-18T01:14:07.935Z",
     "dsstore": {
       "ok": true,
