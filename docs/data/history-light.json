@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-18T08:42:20.736Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1243,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1047,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2256,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-18T08:14:11.340Z",
     "dsstore": {
       "ok": true,
@@ -1332,38 +1358,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0.03046146851557172,
-      "koArticles": {
-        "81458": {
-          "since": "2026-12-17T07:45:21.594Z",
-          "alerted": false,
-          "title": "한화 독자 발사체 2028년 첫 발사 추진…\"발사체는 연구개발품 아닌 제품\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-17T08:14:24.182Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1727,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1125,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2582,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030832949838932353,
       "koArticles": {
         "81458": {
           "since": "2026-12-17T07:45:21.594Z",
