@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-18T05:14:19.011Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1419,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 849,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2024,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.025623107384113674,
+      "koArticles": {
+        "81470": {
+          "since": "2026-12-18T05:14:18.924Z",
+          "alerted": false,
+          "title": "[AI 동행] \"위험한 답변 막아라\"..,생성형 AI로 안전장치 만든 중학생들"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-18T04:44:09.921Z",
     "dsstore": {
       "ok": true,
@@ -1341,32 +1373,6 @@
           "title": "강릉 가뭄 해갈·치매 치료 후보물질 개발…출연연 우수연구자 82명 포상"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-17T05:14:12.198Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1533,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1084,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2194,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
