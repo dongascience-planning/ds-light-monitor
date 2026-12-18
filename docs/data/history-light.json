@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-18T04:14:11.770Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1202,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 863,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1907,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05429113323850166,
+      "koArticles": {
+        "81475": {
+          "since": "2026-12-18T04:14:11.690Z",
+          "alerted": false,
+          "title": "'시스템대사공학 창시' 이상엽 KAIST 교수, 아시아 합성생물학회 초대 업적상"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-18T03:44:06.760Z",
     "dsstore": {
       "ok": true,
@@ -1388,31 +1420,5 @@
       "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
     },
     "runnerIssue": true
-  },
-  {
-    "ts": "2026-12-17T03:44:29.534Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1261,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 896,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1947,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
   }
 ]
