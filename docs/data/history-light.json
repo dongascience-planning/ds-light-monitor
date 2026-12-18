@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-18T04:44:09.921Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1510,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 976,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2175,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-18T04:14:11.770Z",
     "dsstore": {
       "ok": true,
@@ -1342,83 +1368,5 @@
       "ratio": 0,
       "koArticles": {}
     }
-  },
-  {
-    "ts": "2026-12-17T04:44:07.932Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1365,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 965,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2115,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02656675749318801,
-      "koArticles": {
-        "81452": {
-          "since": "2026-12-17T04:44:07.838Z",
-          "alerted": false,
-          "title": "스페이스린텍, 230억 규모 '우주의약' 과제 선정…2029년 우주서 의약품 생산·회수"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-17T04:16:36.608Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1406,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 895,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2133,
-      "slow": false,
-      "imgBroken": false
-    }
-  },
-  {
-    "ts": "2026-12-17T04:15:35.621Z",
-    "dsstore": {
-      "ok": false,
-      "elapsed": null,
-      "slow": false,
-      "imgBroken": false,
-      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
-    },
-    "dotcom": {
-      "ok": false,
-      "elapsed": null,
-      "slow": false,
-      "imgBroken": false,
-      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
-    },
-    "dl": {
-      "ok": false,
-      "elapsed": null,
-      "slow": false,
-      "imgBroken": false,
-      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
-    },
-    "runnerIssue": true
   }
 ]
