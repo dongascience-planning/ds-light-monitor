@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-18T02:44:10.912Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1284,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 885,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2127,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.026018880957863227,
+      "koArticles": {
+        "81468": {
+          "since": "2026-12-18T01:14:07.859Z",
+          "alerted": false,
+          "title": "[스페이스버드2] ⑱ \"나도 우주에서 일할 수 있을까\""
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-18T02:14:46.022Z",
     "dsstore": {
       "ok": true,
@@ -1355,38 +1387,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-17T02:44:07.671Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1483,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 975,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2087,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0292772186642269,
-      "koArticles": {
-        "81451": {
-          "since": "2026-12-17T02:44:07.573Z",
-          "alerted": false,
-          "title": "실온서 잘 굳는 조미소금, 옥수수 전분 원료로 해결"
-        }
-      }
     }
   }
 ]
