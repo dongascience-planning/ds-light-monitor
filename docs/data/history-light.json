@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-18T23:14:45.194Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1672,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 926,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1894,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-18T22:44:17.441Z",
     "dsstore": {
       "ok": true,
@@ -1142,43 +1168,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-17T23:14:10.686Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1380,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1111,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1713,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.057049333645078325,
-      "koArticles": {
-        "81414": {
-          "since": "2026-12-17T23:14:10.592Z",
-          "alerted": false,
-          "title": "[1% 의사과학자] ⑬전공의 집단사직이 불러온 응급실 부하 줄인 AI 개발"
-        },
-        "81461": {
-          "since": "2026-12-17T23:14:10.592Z",
-          "alerted": false,
-          "title": "유럽 \"10년 내 美·러 없이 유인 우주임무 독자 수행\""
-        }
-      }
     }
   }
 ]
