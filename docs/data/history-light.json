@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-18T21:44:15.898Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1816,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1045,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2250,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-18T21:14:35.909Z",
     "dsstore": {
       "ok": true,
@@ -1165,32 +1191,6 @@
           "title": "밤하늘 가른 누리호부터 유전자 교정까지…세계 최초, 최고 쏟아진 한국 R&D우수성과"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-17T21:44:10.259Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1502,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 971,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1836,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
