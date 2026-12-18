@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-18T00:14:17.070Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1176,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1036,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1788,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-17T23:44:07.861Z",
     "dsstore": {
       "ok": true,
@@ -1347,64 +1373,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1890,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-17T00:14:08.880Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1202,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1075,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2231,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02990568207959512,
-      "koArticles": {
-        "81438": {
-          "since": "2026-12-17T00:14:08.813Z",
-          "alerted": false,
-          "title": "\"고속도로에서 골목길까지\"…가장 정밀한 생쥐 뇌 신경회로 지도"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-16T23:44:09.433Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1648,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 985,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2011,
       "slow": false,
       "imgBroken": false
     },
