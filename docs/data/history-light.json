@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-18T09:14:11.440Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1591,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 953,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2099,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05966930265995687,
+      "koArticles": {
+        "81483": {
+          "since": "2026-12-18T09:14:11.363Z",
+          "alerted": false,
+          "title": "[과기원NOW] '빛의 CT'로 살아 있는 세포 본 KAIST 박용근, 美 국립발명학술원 펠로우 선출 外"
+        },
+        "81484": {
+          "since": "2026-12-18T09:14:11.363Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 우주청, 한국형 위성항법 신호 규격 단계적 공개…국내 기업 개발 지원 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-18T08:42:20.736Z",
     "dsstore": {
       "ok": true,
@@ -1295,70 +1332,6 @@
           "alerted": false,
           "title": "[의학바이오게시판] JW중외제약, 우주의학 프로젝트 참여…AI 신약개발 추진"
         },
-        "81458": {
-          "since": "2026-12-17T07:45:21.594Z",
-          "alerted": false,
-          "title": "한화 독자 발사체 2028년 첫 발사 추진…\"발사체는 연구개발품 아닌 제품\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-17T09:14:08.899Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1440,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1000,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2069,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03130841121495327,
-      "koArticles": {
-        "81458": {
-          "since": "2026-12-17T07:45:21.594Z",
-          "alerted": false,
-          "title": "한화 독자 발사체 2028년 첫 발사 추진…\"발사체는 연구개발품 아닌 제품\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-17T08:44:12.356Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1309,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 990,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2171,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03046146851557172,
-      "koArticles": {
         "81458": {
           "since": "2026-12-17T07:45:21.594Z",
           "alerted": false,
