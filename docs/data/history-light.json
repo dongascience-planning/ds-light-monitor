@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-19T09:14:16.093Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1249,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1022,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2078,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-19T08:44:15.833Z",
     "dsstore": {
       "ok": true,
@@ -1089,43 +1115,6 @@
       "untranslated": false,
       "ratio": 0.031050011851149563,
       "koArticles": {
-        "81484": {
-          "since": "2026-12-18T09:14:11.363Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 우주청, 한국형 위성항법 신호 규격 단계적 공개…국내 기업 개발 지원 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-18T09:14:11.440Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1591,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 953,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2099,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05966930265995687,
-      "koArticles": {
-        "81483": {
-          "since": "2026-12-18T09:14:11.363Z",
-          "alerted": false,
-          "title": "[과기원NOW] '빛의 CT'로 살아 있는 세포 본 KAIST 박용근, 美 국립발명학술원 펠로우 선출 外"
-        },
         "81484": {
           "since": "2026-12-18T09:14:11.363Z",
           "alerted": false,
