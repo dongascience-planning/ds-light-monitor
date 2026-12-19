@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-19T05:14:53.751Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1438,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 968,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2103,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-19T04:44:14.290Z",
     "dsstore": {
       "ok": true,
@@ -1106,38 +1132,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-18T05:14:19.011Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1419,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 849,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2024,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.025623107384113674,
-      "koArticles": {
-        "81470": {
-          "since": "2026-12-18T05:14:18.924Z",
-          "alerted": false,
-          "title": "[AI 동행] \"위험한 답변 막아라\"..,생성형 AI로 안전장치 만든 중학생들"
-        }
-      }
     }
   }
 ]
