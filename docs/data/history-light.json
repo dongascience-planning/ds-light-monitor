@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-19T08:44:15.833Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1252,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1212,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1996,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-19T08:14:32.842Z",
     "dsstore": {
       "ok": true,
@@ -1106,32 +1132,6 @@
           "title": "[사이언스게시판] 우주청, 한국형 위성항법 신호 규격 단계적 공개…국내 기업 개발 지원 外"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-18T08:42:20.736Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1243,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1047,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2256,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
