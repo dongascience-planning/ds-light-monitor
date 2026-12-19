@@ -1,28 +1,49 @@
 [
   {
+    "ts": "2026-12-19T16:16:41.740Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1395,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1069,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1878,
+      "slow": false,
+      "imgBroken": false
+    }
+  },
+  {
     "ts": "2026-12-19T16:15:49.361Z",
-    "recheckPending": true,
     "dsstore": {
       "ok": false,
       "elapsed": null,
       "slow": false,
       "imgBroken": false,
-      "error": "타임아웃 (20초 초과)"
+      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
     },
     "dotcom": {
       "ok": false,
       "elapsed": null,
       "slow": false,
       "imgBroken": false,
-      "error": "타임아웃 (20초 초과)"
+      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
     },
     "dl": {
       "ok": false,
       "elapsed": null,
       "slow": false,
       "imgBroken": false,
-      "error": "타임아웃 (20초 초과)"
-    }
+      "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
+    },
+    "runnerIssue": true
   },
   {
     "ts": "2026-12-19T15:44:15.101Z",
