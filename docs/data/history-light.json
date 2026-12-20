@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-20T03:44:16.659Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1516,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1011,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2331,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02666020358700921,
+      "koArticles": {
+        "81492": {
+          "since": "2026-12-20T03:44:16.599Z",
+          "alerted": false,
+          "title": "연구재단, 유럽 3개국 순방…노벨재단·EU 연구협력 확대"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-20T03:14:12.712Z",
     "dsstore": {
       "ok": true,
@@ -1239,58 +1271,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2224,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-19T03:44:11.492Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1496,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1124,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2374,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-19T03:14:39.215Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1508,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 904,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2057,
       "slow": false,
       "imgBroken": false
     },
