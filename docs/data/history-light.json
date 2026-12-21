@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-21T08:44:29.439Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1791,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1182,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2236,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.06023494126468383,
+      "koArticles": {
+        "81512": {
+          "since": "2026-12-21T08:44:29.375Z",
+          "alerted": false,
+          "title": "[과기원NOW] KAIST, 불순물 섞인 수소도 골라 저장하는 보호막 개발 外"
+        },
+        "81513": {
+          "since": "2026-12-21T08:44:29.375Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 2027년도 집단기초연구에 4693억원…미래연구센터 신설 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-21T08:14:14.500Z",
     "dsstore": {
       "ok": true,
@@ -1164,58 +1201,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2293,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T08:44:11.652Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1525,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 992,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1963,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T08:14:17.783Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1407,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 883,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2157,
       "slow": false,
       "imgBroken": false
     },
