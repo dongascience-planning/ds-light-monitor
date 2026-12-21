@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-21T03:44:34.876Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1849,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1114,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1970,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-21T03:14:16.688Z",
     "dsstore": {
       "ok": true,
@@ -1147,38 +1173,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T03:44:16.659Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1516,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1011,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2331,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02666020358700921,
-      "koArticles": {
-        "81492": {
-          "since": "2026-12-20T03:44:16.599Z",
-          "alerted": false,
-          "title": "연구재단, 유럽 3개국 순방…노벨재단·EU 연구협력 확대"
-        }
-      }
     }
   }
 ]
