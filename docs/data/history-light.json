@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-21T03:14:16.688Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1823,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1056,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2214,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03500875218804701,
+      "koArticles": {
+        "81499": {
+          "since": "2026-12-21T03:14:16.600Z",
+          "alerted": false,
+          "title": "암 찾는 방사성의약품에 도피민 적용, 결합 유지율 2.6배 향상"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-21T02:44:12.249Z",
     "dsstore": {
       "ok": true,
@@ -1147,53 +1179,6 @@
           "title": "연구재단, 유럽 3개국 순방…노벨재단·EU 연구협력 확대"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-20T03:14:12.712Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1344,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 942,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1812,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T02:44:57.005Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1513,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1216,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1973,
-      "slow": false,
-      "imgBroken": false
     }
   }
 ]
