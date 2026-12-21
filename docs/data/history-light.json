@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-21T00:14:17.695Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1231,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 894,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1836,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-20T23:44:14.133Z",
     "dsstore": {
       "ok": true,
@@ -1172,64 +1198,6 @@
           "since": "2026-12-20T00:44:11.454Z",
           "alerted": false,
           "title": "중국서 11년만 '메르스' 확진…3명 중 1명 사망"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-20T00:14:19.402Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1384,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 785,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1792,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-19T23:44:16.653Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1211,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 892,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1684,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02815848492399701,
-      "koArticles": {
-        "81486": {
-          "since": "2026-12-19T23:44:16.565Z",
-          "alerted": false,
-          "title": "KAIST 이어 GIST도…대법원장 탄핵 시국선언 확산"
         }
       }
     }
