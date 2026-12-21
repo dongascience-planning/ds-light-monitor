@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-21T06:44:17.171Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1525,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1412,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1884,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.030439121756487025,
+      "koArticles": {
+        "81502": {
+          "since": "2026-12-21T06:44:17.093Z",
+          "alerted": false,
+          "title": "선후배 작가 한자리 'SF 창작 토크'… 5년째 맞은 SF스토리 공모전"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-21T06:14:13.025Z",
     "dsstore": {
       "ok": true,
@@ -1146,32 +1178,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2112,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T06:44:09.195Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1562,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 794,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1918,
       "slow": false,
       "imgBroken": false
     },
