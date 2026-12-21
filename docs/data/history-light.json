@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-21T07:44:10.795Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1422,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 956,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2038,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02982848620432513,
+      "koArticles": {
+        "81509": {
+          "since": "2026-12-21T07:44:10.697Z",
+          "alerted": false,
+          "title": "대한민국 과학상·공학상에 '애니온' 입증 기여한 심흥선 교수 등 4인"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-21T07:14:14.494Z",
     "dsstore": {
       "ok": true,
@@ -1184,32 +1216,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2359,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T07:14:19.184Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1626,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 984,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2112,
       "slow": false,
       "imgBroken": false
     },
