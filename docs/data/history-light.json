@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-21T01:14:13.354Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1518,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 982,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2334,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-21T00:14:17.695Z",
     "dsstore": {
       "ok": true,
@@ -1142,64 +1168,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T01:14:11.013Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1367,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 936,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1756,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-20T00:44:11.537Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1421,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1029,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2169,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029007251812953237,
-      "koArticles": {
-        "81487": {
-          "since": "2026-12-20T00:44:11.454Z",
-          "alerted": false,
-          "title": "중국서 11년만 '메르스' 확진…3명 중 1명 사망"
-        }
-      }
     }
   }
 ]
