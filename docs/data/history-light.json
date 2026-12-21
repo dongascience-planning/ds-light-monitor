@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-21T07:14:14.494Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1302,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1032,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1867,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.029779779779779778,
+      "koArticles": {
+        "81508": {
+          "since": "2026-12-21T07:14:14.439Z",
+          "alerted": false,
+          "title": "전고체전지 '누르는 힘' 5분의 1로 줄여도 충·방전 안정적"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-21T06:44:17.171Z",
     "dsstore": {
       "ok": true,
