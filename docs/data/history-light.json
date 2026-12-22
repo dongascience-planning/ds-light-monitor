@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-22T07:14:23.192Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1449,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1189,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2111,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-22T06:44:14.404Z",
     "dsstore": {
       "ok": true,
@@ -1221,70 +1247,6 @@
           "since": "2026-12-21T07:44:10.697Z",
           "alerted": false,
           "title": "대한민국 과학상·공학상에 '애니온' 입증 기여한 심흥선 교수 등 4인"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-21T07:14:14.494Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1302,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1032,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1867,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029779779779779778,
-      "koArticles": {
-        "81508": {
-          "since": "2026-12-21T07:14:14.439Z",
-          "alerted": false,
-          "title": "전고체전지 '누르는 힘' 5분의 1로 줄여도 충·방전 안정적"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-21T06:44:17.171Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1525,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1412,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1884,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030439121756487025,
-      "koArticles": {
-        "81502": {
-          "since": "2026-12-21T06:44:17.093Z",
-          "alerted": false,
-          "title": "선후배 작가 한자리 'SF 창작 토크'… 5년째 맞은 SF스토리 공모전"
         }
       }
     }
