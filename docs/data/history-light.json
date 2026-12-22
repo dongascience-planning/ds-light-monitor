@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-22T04:14:17.222Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1430,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1036,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1893,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-22T03:44:40.442Z",
     "dsstore": {
       "ok": true,
@@ -1241,32 +1267,6 @@
           "title": "빛깔 바꿔 정보 쓰고 지운다…차세대 광메모리 반도체 소재 개발"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-21T04:14:15.354Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1366,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 942,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1753,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
