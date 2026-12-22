@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-22T07:44:14.998Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1386,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1009,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2042,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-22T07:14:23.192Z",
     "dsstore": {
       "ok": true,
@@ -1217,38 +1243,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-21T07:44:10.795Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1422,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 956,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2038,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02982848620432513,
-      "koArticles": {
-        "81509": {
-          "since": "2026-12-21T07:44:10.697Z",
-          "alerted": false,
-          "title": "대한민국 과학상·공학상에 '애니온' 입증 기여한 심흥선 교수 등 4인"
-        }
-      }
     }
   }
 ]
