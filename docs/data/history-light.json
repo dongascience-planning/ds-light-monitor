@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-22T08:14:16.088Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1288,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 971,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2434,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.031448016897441915,
+      "koArticles": {
+        "81532": {
+          "since": "2026-12-22T08:14:15.984Z",
+          "alerted": false,
+          "title": "[삶 지키는 과학] ⑩지역 현장 '해결사'로 나선 과학기술, 어민부터 상인까지 지킨다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-22T07:44:14.998Z",
     "dsstore": {
       "ok": true,
@@ -1217,32 +1249,6 @@
           "title": "[사이언스게시판] 2027년도 집단기초연구에 4693억원…미래연구센터 신설 外"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-21T08:14:14.500Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1573,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1139,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2144,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
