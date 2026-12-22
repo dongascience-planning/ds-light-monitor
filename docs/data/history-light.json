@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-22T01:44:17.090Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1700,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1149,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2308,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.06217743917424429,
+      "koArticles": {
+        "81517": {
+          "since": "2026-12-22T01:44:17.046Z",
+          "alerted": false,
+          "title": "전세계 식물 광합성량, AI로 계산…24년치 데이터 구축"
+        },
+        "81519": {
+          "since": "2026-12-22T01:44:17.046Z",
+          "alerted": false,
+          "title": "위성 많다고 인터넷 잘될까...최소 위성·최대 효율 배치법 찾았다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-22T01:15:21.787Z",
     "dsstore": {
       "ok": true,
@@ -1229,32 +1266,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2053,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-21T01:40:21.097Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1695,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1168,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 3419,
       "slow": false,
       "imgBroken": false
     },
