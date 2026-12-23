@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-23T02:14:11.389Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1232,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1017,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1880,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-23T01:44:14.366Z",
     "dsstore": {
       "ok": true,
@@ -1248,69 +1274,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-22T02:14:12.654Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1215,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 990,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2046,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-22T01:44:17.090Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1700,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1149,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2308,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.06217743917424429,
-      "koArticles": {
-        "81517": {
-          "since": "2026-12-22T01:44:17.046Z",
-          "alerted": false,
-          "title": "전세계 식물 광합성량, AI로 계산…24년치 데이터 구축"
-        },
-        "81519": {
-          "since": "2026-12-22T01:44:17.046Z",
-          "alerted": false,
-          "title": "위성 많다고 인터넷 잘될까...최소 위성·최대 효율 배치법 찾았다"
-        }
-      }
     }
   }
 ]
