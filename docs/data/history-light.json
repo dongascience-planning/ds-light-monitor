@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-23T09:44:16.284Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1126,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 948,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1860,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-23T09:14:11.878Z",
     "dsstore": {
       "ok": true,
@@ -1272,75 +1298,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-22T09:44:15.230Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1077,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 979,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1864,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.059771188419332245,
-      "koArticles": {
-        "81535": {
-          "since": "2026-12-22T09:44:15.126Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 에너지연, 실패 학습해 화학공정 최적조건 찾는 AI 개발 外"
-        },
-        "81536": {
-          "since": "2026-12-22T09:44:15.126Z",
-          "alerted": false,
-          "title": "[과기원NOW] 포스텍, 위성 관측으로 국내 이산화탄소 농도 분포 분석 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-22T09:14:37.535Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1415,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1013,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2410,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0294595221526328,
-      "koArticles": {
-        "81534": {
-          "since": "2026-12-22T09:14:37.482Z",
-          "alerted": false,
-          "title": "쉽게 깨지는 '금속유리'…원자배열서 연성 높일 실마리 발견"
-        }
-      }
     }
   }
 ]
