@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-24T08:44:17.332Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1261,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1183,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2291,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-24T08:14:08.821Z",
     "dsstore": {
       "ok": true,
@@ -1319,38 +1345,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T08:14:12.229Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1220,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1086,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1938,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027175154144781912,
-      "koArticles": {
-        "81556": {
-          "since": "2026-12-23T08:14:12.184Z",
-          "alerted": false,
-          "title": "[올해의 여성과학자, 그 후] ③\"상 받고 애국자 됐다\"…신약 개발 후배 양성하는 창업가"
-        }
-      }
     }
   }
 ]
