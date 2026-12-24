@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-24T05:44:10.570Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1481,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 948,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2042,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-24T05:14:16.549Z",
     "dsstore": {
       "ok": true,
@@ -1266,38 +1292,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T05:44:11.029Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1686,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1080,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2230,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028676301904106447,
-      "koArticles": {
-        "81550": {
-          "since": "2026-12-23T05:14:10.474Z",
-          "alerted": false,
-          "title": "\"R&D 성과 기업 확산 막힌 '동맥경화'…AI인력·연구데이터 활용체계 미비\""
-        }
-      }
     }
   }
 ]
