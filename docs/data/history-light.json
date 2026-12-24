@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-24T00:44:14.295Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1713,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1110,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2262,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.028819762122598354,
+      "koArticles": {
+        "81563": {
+          "since": "2026-12-24T00:44:14.229Z",
+          "alerted": false,
+          "title": "비대면 진료 24일 정식 시행…초진처방·약배송 제한 '쟁점'"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-24T00:14:10.945Z",
     "dsstore": {
       "ok": true,
@@ -1259,64 +1291,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2143,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T00:44:11.926Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1955,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1136,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2068,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02839564600094652,
-      "koArticles": {
-        "81540": {
-          "since": "2026-12-23T00:44:11.847Z",
-          "alerted": false,
-          "title": "충남 서천서 올해 최대 규모 3.6 지진…\"원자로 이상 없어\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-23T00:14:20.371Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1339,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1557,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1999,
       "slow": false,
       "imgBroken": false
     },
