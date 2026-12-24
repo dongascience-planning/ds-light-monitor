@@ -1,7 +1,27 @@
 [
   {
+    "ts": "2026-12-24T07:44:53.643Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1357,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1229,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2452,
+      "slow": false,
+      "imgBroken": false
+    }
+  },
+  {
     "ts": "2026-12-24T07:44:10.457Z",
-    "recheckPending": true,
     "dsstore": {
       "ok": true,
       "elapsed": 1172,
@@ -35,7 +55,8 @@
           "title": "[과기원NOW] KAIST, 반도체 '신경다리'로 떨어진 두 신경망 연결 外"
         }
       }
-    }
+    },
+    "runnerIssue": true
   },
   {
     "ts": "2026-12-24T07:14:17.964Z",
@@ -1302,38 +1323,6 @@
           "since": "2026-12-23T08:14:12.184Z",
           "alerted": false,
           "title": "[올해의 여성과학자, 그 후] ③\"상 받고 애국자 됐다\"…신약 개발 후배 양성하는 창업가"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-23T07:44:20.327Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1403,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 813,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1814,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02601551802829758,
-      "koArticles": {
-        "81553": {
-          "since": "2026-12-23T07:44:20.260Z",
-          "alerted": false,
-          "title": "사족보행로봇 마라톤 완주·국가 AI 전략…2026년 국내10대 과학기술 뉴스"
         }
       }
     }
