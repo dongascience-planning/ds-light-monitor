@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-24T01:44:14.098Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1908,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1110,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2080,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.026934489842501713,
+      "koArticles": {
+        "81565": {
+          "since": "2026-12-24T01:44:14.011Z",
+          "alerted": false,
+          "title": "'한국형 뉴럴링크' 2035년 상용화 목표로 4000억 투입"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-24T01:14:10.546Z",
     "dsstore": {
       "ok": true,
@@ -1265,58 +1297,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1880,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T01:44:14.366Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1368,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1206,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2154,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T01:14:12.659Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1816,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1099,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2143,
       "slow": false,
       "imgBroken": false
     },
