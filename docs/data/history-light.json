@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-24T07:14:17.964Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1407,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1032,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2374,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-24T06:44:16.059Z",
     "dsstore": {
       "ok": true,
@@ -1272,32 +1298,6 @@
           "title": "사족보행로봇 마라톤 완주·국가 AI 전략…2026년 국내10대 과학기술 뉴스"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-23T07:14:11.266Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1044,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1168,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1690,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
