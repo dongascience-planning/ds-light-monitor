@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-24T02:14:13.530Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1192,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1003,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2225,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.027606662103582022,
+      "koArticles": {
+        "81566": {
+          "since": "2026-12-24T02:14:13.431Z",
+          "alerted": false,
+          "title": "상급종합병원 47곳 지정…강남세브란스·이대목동 등 5곳 탈락"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-24T01:44:14.098Z",
     "dsstore": {
       "ok": true,
@@ -1271,32 +1303,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2076,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T02:14:11.389Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1232,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1017,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1880,
       "slow": false,
       "imgBroken": false
     },
