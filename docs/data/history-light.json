@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-24T05:14:16.549Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1098,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1157,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1757,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-24T04:44:13.235Z",
     "dsstore": {
       "ok": true,
@@ -1259,38 +1285,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2230,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028676301904106447,
-      "koArticles": {
-        "81550": {
-          "since": "2026-12-23T05:14:10.474Z",
-          "alerted": false,
-          "title": "\"R&D 성과 기업 확산 막힌 '동맥경화'…AI인력·연구데이터 활용체계 미비\""
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-23T05:14:10.535Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1069,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 829,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1613,
       "slow": false,
       "imgBroken": false
     },
