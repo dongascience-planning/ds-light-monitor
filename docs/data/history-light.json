@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-24T03:44:45.225Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1854,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 871,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2373,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-24T03:14:19.742Z",
     "dsstore": {
       "ok": true,
@@ -1278,38 +1304,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-23T03:44:11.088Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1321,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1032,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2132,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028551034975017844,
-      "koArticles": {
-        "81545": {
-          "since": "2026-12-23T03:14:13.323Z",
-          "alerted": false,
-          "title": "내년 바이오·의료 R&D에 8736억 투입…희귀·난치질환 민관합작법인 추진"
-        }
-      }
     }
   }
 ]
