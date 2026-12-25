@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-25T07:44:16.630Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1395,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1054,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2063,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-25T07:14:38.703Z",
     "dsstore": {
       "ok": true,
@@ -1261,43 +1287,5 @@
       "slow": false,
       "imgBroken": false
     }
-  },
-  {
-    "ts": "2026-12-24T07:44:10.457Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1172,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 946,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2153,
-      "slow": false,
-      "imgBroken": true
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.057349397590361444,
-      "koArticles": {
-        "81582": {
-          "since": "2026-12-24T07:44:10.392Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 국립과천과학관, 수소·AI 담은 '전시관 속 전시관' 개관 外"
-        },
-        "81583": {
-          "since": "2026-12-24T07:44:10.392Z",
-          "alerted": false,
-          "title": "[과기원NOW] KAIST, 반도체 '신경다리'로 떨어진 두 신경망 연결 外"
-        }
-      }
-    },
-    "runnerIssue": true
   }
 ]
