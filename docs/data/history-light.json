@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-25T02:14:39.726Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1294,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 880,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2009,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-25T01:44:12.450Z",
     "dsstore": {
       "ok": true,
@@ -1282,70 +1308,6 @@
           "since": "2026-12-24T02:14:13.431Z",
           "alerted": false,
           "title": "상급종합병원 47곳 지정…강남세브란스·이대목동 등 5곳 탈락"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-24T02:14:13.530Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1192,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1003,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2225,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027606662103582022,
-      "koArticles": {
-        "81566": {
-          "since": "2026-12-24T02:14:13.431Z",
-          "alerted": false,
-          "title": "상급종합병원 47곳 지정…강남세브란스·이대목동 등 5곳 탈락"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-24T01:44:14.098Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1908,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1110,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2080,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.026934489842501713,
-      "koArticles": {
-        "81565": {
-          "since": "2026-12-24T01:44:14.011Z",
-          "alerted": false,
-          "title": "'한국형 뉴럴링크' 2035년 상용화 목표로 4000억 투입"
         }
       }
     }
