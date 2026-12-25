@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-25T00:44:24.352Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1656,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1041,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2237,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-25T00:14:10.367Z",
     "dsstore": {
       "ok": true,
@@ -1296,38 +1322,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-24T00:44:14.295Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1713,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1110,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2262,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028819762122598354,
-      "koArticles": {
-        "81563": {
-          "since": "2026-12-24T00:44:14.229Z",
-          "alerted": false,
-          "title": "비대면 진료 24일 정식 시행…초진처방·약배송 제한 '쟁점'"
-        }
-      }
     }
   }
 ]
