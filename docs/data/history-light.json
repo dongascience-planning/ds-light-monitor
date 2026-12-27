@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-27T04:14:13.593Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1340,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1230,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1978,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.030932937391734718,
+      "koArticles": {
+        "81594": {
+          "since": "2026-12-27T03:44:13.572Z",
+          "alerted": false,
+          "title": "감기로 첫 비대면진료시 주소지 의원서 7일내 처방 가능"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-27T03:44:13.641Z",
     "dsstore": {
       "ok": true,
@@ -1235,32 +1267,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2193,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-26T04:14:11.283Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1355,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1003,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1939,
       "slow": false,
       "imgBroken": false
     },
