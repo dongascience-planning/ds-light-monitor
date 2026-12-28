@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-28T01:44:14.329Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1809,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1194,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2005,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.056298200514138814,
+      "koArticles": {
+        "81600": {
+          "since": "2026-12-28T01:44:14.259Z",
+          "alerted": false,
+          "title": "韓 KIST·美 하버드 공동연구 10년 결실…암 백신 기업 '도리나노' 창업"
+        },
+        "81601": {
+          "since": "2026-12-28T01:44:14.259Z",
+          "alerted": false,
+          "title": "2027년 새해 첫 해 7시 26분 독도에서 가장 먼저"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-28T01:14:37.960Z",
     "dsstore": {
       "ok": true,
@@ -1289,32 +1326,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2213,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T01:44:13.921Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1527,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 976,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2224,
       "slow": false,
       "imgBroken": false
     },
