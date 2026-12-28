@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-28T02:44:13.421Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1344,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 995,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1694,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0274949083503055,
+      "koArticles": {
+        "81603": {
+          "since": "2026-12-28T02:14:11.482Z",
+          "alerted": false,
+          "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-28T02:14:11.552Z",
     "dsstore": {
       "ok": true,
@@ -1313,58 +1345,6 @@
           "title": "수도권 두 차례 강한 눈…연휴 귀경길·월요일 출근길 빙판 주의"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-27T02:44:11.671Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1192,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1057,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2034,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T02:14:13.057Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1212,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1113,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2213,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
