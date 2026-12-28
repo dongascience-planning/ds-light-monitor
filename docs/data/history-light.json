@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-28T08:44:45.864Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1570,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1185,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2945,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.09136171272093602,
+      "koArticles": {
+        "81618": {
+          "since": "2026-12-28T08:44:45.818Z",
+          "alerted": false,
+          "title": "[의학바이오게시판] 질병청, 한국인 21만명 건강정보 연계자료 개방"
+        },
+        "81620": {
+          "since": "2026-12-28T08:44:45.818Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 우주항공청, 위성 위협하는 '고에너지 전자' 경보서비스 시작 外"
+        },
+        "81621": {
+          "since": "2026-12-28T08:44:45.818Z",
+          "alerted": false,
+          "title": "[과기원NOW] UNIST, 수소 생산·저장·방출에 모두 쓰는 촉매 개발 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-28T08:14:13.697Z",
     "dsstore": {
       "ok": true,
@@ -1341,31 +1383,5 @@
       "error": "타임아웃 (20초 초과) · 교차 재점검 통과 → 러너 경로 문제 또는 단기 자연복구로 판정"
     },
     "runnerIssue": true
-  },
-  {
-    "ts": "2026-12-27T08:14:16.964Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1500,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 940,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1840,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
   }
 ]
