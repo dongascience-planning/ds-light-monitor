@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-28T02:14:11.552Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1469,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 982,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2413,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0274949083503055,
+      "koArticles": {
+        "81603": {
+          "since": "2026-12-28T02:14:11.482Z",
+          "alerted": false,
+          "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-28T01:44:14.329Z",
     "dsstore": {
       "ok": true,
