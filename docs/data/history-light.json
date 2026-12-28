@@ -1,7 +1,6 @@
 [
   {
     "ts": "2026-12-28T01:14:37.960Z",
-    "recheckPending": true,
     "dsstore": {
       "ok": true,
       "elapsed": 1757,
@@ -25,7 +24,8 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
+    },
+    "recheckConfirmed": true
   },
   {
     "ts": "2026-12-28T00:44:14.246Z",
