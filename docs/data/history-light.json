@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-28T22:14:14.422Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1412,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1159,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2152,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-28T21:44:16.923Z",
     "dsstore": {
       "ok": true,
@@ -1296,32 +1322,6 @@
           "title": "'작지만 강한 대학' 포스텍 40년, 미래가 기대되는 이유는 '사람'"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-27T22:14:15.144Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1193,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 813,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2183,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
