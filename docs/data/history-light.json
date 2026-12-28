@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-28T01:14:37.960Z",
+    "recheckPending": true,
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1757,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": false,
+      "elapsed": null,
+      "slow": false,
+      "imgBroken": false,
+      "error": "타임아웃 (20초 초과)"
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2140,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-28T00:44:14.246Z",
     "dsstore": {
       "ok": true,
@@ -1294,38 +1322,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T01:14:17.730Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1457,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1028,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2222,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.029542097488921712,
-      "koArticles": {
-        "81590": {
-          "since": "2026-12-27T01:14:17.636Z",
-          "alerted": false,
-          "title": "수심 1500m 바닷속 화산에서 전기 생산"
-        }
-      }
     }
   }
 ]
