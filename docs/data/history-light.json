@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-28T05:14:10.736Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1245,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1091,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1936,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-28T04:44:11.580Z",
     "dsstore": {
       "ok": true,
@@ -1328,38 +1354,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T04:44:16.083Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1589,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1298,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2241,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.030932937391734718,
-      "koArticles": {
-        "81594": {
-          "since": "2026-12-27T03:44:13.572Z",
-          "alerted": false,
-          "title": "감기로 첫 비대면진료시 주소지 의원서 7일내 처방 가능"
-        }
-      }
     }
   }
 ]
