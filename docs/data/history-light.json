@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-28T06:44:15.670Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1482,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 959,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1847,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.029733163913595935,
+      "koArticles": {
+        "81612": {
+          "since": "2026-12-28T06:44:15.577Z",
+          "alerted": false,
+          "title": "더 안전한 선크림 만든다…피부세포 '초기 방어 기전' 규명"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-28T06:14:17.259Z",
     "dsstore": {
       "ok": true,
@@ -1301,58 +1333,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2253,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T06:44:16.319Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1041,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 959,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1640,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T06:14:19.096Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1041,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 988,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1703,
       "slow": false,
       "imgBroken": false
     },
