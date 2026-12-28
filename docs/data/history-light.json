@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-28T22:44:12.835Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1343,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1395,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2331,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-28T22:14:14.422Z",
     "dsstore": {
       "ok": true,
@@ -1290,38 +1316,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-27T22:44:10.758Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1345,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 899,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2160,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03225806451612903,
-      "koArticles": {
-        "81551": {
-          "since": "2026-12-27T22:44:10.679Z",
-          "alerted": false,
-          "title": "'작지만 강한 대학' 포스텍 40년, 미래가 기대되는 이유는 '사람'"
-        }
-      }
     }
   }
 ]
