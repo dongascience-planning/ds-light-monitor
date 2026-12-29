@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-29T02:14:13.709Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1087,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 970,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1699,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-29T01:44:12.171Z",
     "dsstore": {
       "ok": true,
@@ -1285,75 +1311,6 @@
           "since": "2026-12-28T02:14:11.482Z",
           "alerted": false,
           "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-28T02:14:11.552Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1469,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 982,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2413,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0274949083503055,
-      "koArticles": {
-        "81603": {
-          "since": "2026-12-28T02:14:11.482Z",
-          "alerted": false,
-          "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-28T01:44:14.329Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1809,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1194,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2005,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.056298200514138814,
-      "koArticles": {
-        "81600": {
-          "since": "2026-12-28T01:44:14.259Z",
-          "alerted": false,
-          "title": "韓 KIST·美 하버드 공동연구 10년 결실…암 백신 기업 '도리나노' 창업"
-        },
-        "81601": {
-          "since": "2026-12-28T01:44:14.259Z",
-          "alerted": false,
-          "title": "2027년 새해 첫 해 7시 26분 독도에서 가장 먼저"
         }
       }
     }
