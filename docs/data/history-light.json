@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-29T05:14:15.169Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1516,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 845,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1623,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-29T04:44:15.431Z",
     "dsstore": {
       "ok": true,
@@ -1287,32 +1313,6 @@
           "title": "과기원 부설 영재학교 경남·경산·전북·충남과학고 선정…2029년 개교"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-28T05:14:10.736Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1245,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1091,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1936,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
