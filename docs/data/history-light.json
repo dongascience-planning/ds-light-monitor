@@ -1,5 +1,52 @@
 [
   {
+    "ts": "2026-12-29T08:14:15.984Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1503,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1873,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2122,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.11777456647398844,
+      "koArticles": {
+        "81642": {
+          "since": "2026-12-29T08:14:15.897Z",
+          "alerted": false,
+          "title": "3D 데이터 조각 90% 지워도 화질 유지되는 경량화 기술"
+        },
+        "81643": {
+          "since": "2026-12-29T08:14:15.897Z",
+          "alerted": false,
+          "title": "광케이블이 지질재난 감시 진동센서로…45km 떨어진 진동도 감지"
+        },
+        "81645": {
+          "since": "2026-12-29T08:14:15.897Z",
+          "alerted": false,
+          "title": "[의학바이오게시판] 식약처, AI 가짜 의사 등 부당광고 365건 적발 外"
+        },
+        "81646": {
+          "since": "2026-12-29T08:14:15.897Z",
+          "alerted": false,
+          "title": "지구 보던 천리안위성, 서로를 찍었다…우주 감시 능력 확인"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-29T07:44:22.202Z",
     "dsstore": {
       "ok": true,
@@ -1298,32 +1345,6 @@
           "title": "[과기원NOW] UNIST, 수소 생산·저장·방출에 모두 쓰는 촉매 개발 外"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-28T08:14:13.697Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1476,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 855,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2100,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
