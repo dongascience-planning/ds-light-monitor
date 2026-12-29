@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-29T09:14:16.906Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1203,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1084,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1947,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05430932703659976,
+      "koArticles": {
+        "81647": {
+          "since": "2026-12-29T09:14:16.804Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 철도연, 중·고교생 5명에 철도기술장학금 수여 外"
+        },
+        "81648": {
+          "since": "2026-12-29T08:44:13.901Z",
+          "alerted": false,
+          "title": "[과기원NOW] 이병하 GIST 명예교수, 발전기금 누적 1000만원 기탁 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-29T08:44:13.975Z",
     "dsstore": {
       "ok": true,
@@ -1303,80 +1340,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-28T09:14:14.640Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1372,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1251,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2489,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.028014616321559074,
-      "koArticles": {
-        "81622": {
-          "since": "2026-12-28T09:14:14.540Z",
-          "alerted": false,
-          "title": "제2회 세종과학상에 김근수·배상수…상금 각 1억원"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-28T08:44:45.864Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1570,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1185,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2945,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.09136171272093602,
-      "koArticles": {
-        "81618": {
-          "since": "2026-12-28T08:44:45.818Z",
-          "alerted": false,
-          "title": "[의학바이오게시판] 질병청, 한국인 21만명 건강정보 연계자료 개방"
-        },
-        "81620": {
-          "since": "2026-12-28T08:44:45.818Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 우주항공청, 위성 위협하는 '고에너지 전자' 경보서비스 시작 外"
-        },
-        "81621": {
-          "since": "2026-12-28T08:44:45.818Z",
-          "alerted": false,
-          "title": "[과기원NOW] UNIST, 수소 생산·저장·방출에 모두 쓰는 촉매 개발 外"
-        }
-      }
     }
   }
 ]
