@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-29T02:44:35.633Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1402,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 918,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1953,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02875090601594588,
+      "koArticles": {
+        "81632": {
+          "since": "2026-12-29T02:44:35.577Z",
+          "alerted": false,
+          "title": "몸집 키운 '거대암세포', 항암제에 버티는 원인 찾았다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-29T02:14:13.709Z",
     "dsstore": {
       "ok": true,
@@ -1274,38 +1306,6 @@
     "dotcomEn": {
       "untranslated": false,
       "ratio": 0.027452974072191154,
-      "koArticles": {
-        "81603": {
-          "since": "2026-12-28T02:14:11.482Z",
-          "alerted": false,
-          "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-28T02:44:13.421Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1344,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 995,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1694,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0274949083503055,
       "koArticles": {
         "81603": {
           "since": "2026-12-28T02:14:11.482Z",
