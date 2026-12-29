@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-29T05:44:14.464Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1676,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1171,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1974,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05971953578336557,
+      "koArticles": {
+        "81634": {
+          "since": "2026-12-29T05:44:14.386Z",
+          "alerted": false,
+          "title": "\"똑같은 단백질도 기능 달라\"…RNA에 숨은 대장암 악성화 원리"
+        },
+        "81638": {
+          "since": "2026-12-29T05:44:14.386Z",
+          "alerted": false,
+          "title": "국산 분광기로 초고온 외계행성 대기 '15년 논쟁' 풀었다"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-29T05:14:15.169Z",
     "dsstore": {
       "ok": true,
@@ -1281,38 +1318,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-28T05:44:14.739Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1723,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1075,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1933,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027130790888149476,
-      "koArticles": {
-        "81611": {
-          "since": "2026-12-28T05:44:14.630Z",
-          "alerted": false,
-          "title": "과기원 부설 영재학교 경남·경산·전북·충남과학고 선정…2029년 개교"
-        }
-      }
     }
   }
 ]
