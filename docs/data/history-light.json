@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-29T03:44:28.919Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1306,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 985,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1763,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-29T03:14:10.691Z",
     "dsstore": {
       "ok": true,
@@ -1281,70 +1307,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-28T03:44:25.486Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 2069,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1152,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2830,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02801556420233463,
-      "koArticles": {
-        "81603": {
-          "since": "2026-12-28T02:14:11.482Z",
-          "alerted": false,
-          "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-28T03:14:38.037Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1215,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 878,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1843,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027452974072191154,
-      "koArticles": {
-        "81603": {
-          "since": "2026-12-28T02:14:11.482Z",
-          "alerted": false,
-          "title": "IBS '생명동역학 수학 그룹' 출범…CI에 김진수 포스텍 교수"
-        }
-      }
     }
   }
 ]
