@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-29T04:44:15.431Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1769,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 993,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2021,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.02988338192419825,
+      "koArticles": {
+        "81636": {
+          "since": "2026-12-29T04:44:15.337Z",
+          "alerted": false,
+          "title": "한국과학기자협회 제31대 회장에 박건형 조선일보 미래기획부장"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-29T04:14:14.816Z",
     "dsstore": {
       "ok": true,
@@ -1274,32 +1306,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1936,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-28T04:44:11.580Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1455,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1069,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2124,
       "slow": false,
       "imgBroken": false
     },
