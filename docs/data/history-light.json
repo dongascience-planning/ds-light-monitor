@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-30T07:44:15.269Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1377,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1945,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2543,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.027332279195843686,
+      "koArticles": {
+        "81666": {
+          "since": "2026-12-30T07:44:15.207Z",
+          "alerted": false,
+          "title": "로봇 심판·용 닮은 결정…사이언스 선정 '2026 최고 뉴스 사진'"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-30T07:14:11.693Z",
     "dsstore": {
       "ok": true,
@@ -1293,32 +1325,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1735,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-29T07:14:15.931Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1139,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1032,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1999,
       "slow": false,
       "imgBroken": false
     },
