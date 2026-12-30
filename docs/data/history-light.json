@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-30T05:14:13.631Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1251,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1052,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1599,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05357543151759695,
+      "koArticles": {
+        "81658": {
+          "since": "2026-12-30T05:14:13.539Z",
+          "alerted": false,
+          "title": "새해 첫날 체감온도 영하 20도 아래…\"해돋이 관측 가능\""
+        },
+        "81661": {
+          "since": "2026-12-30T05:14:13.539Z",
+          "alerted": false,
+          "title": "1분만에 투여 끝…세계 1위 항암제 '키트루다', 새해 건보 적용"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-30T04:44:13.030Z",
     "dsstore": {
       "ok": true,
@@ -1284,64 +1321,6 @@
           "since": "2026-12-29T05:44:14.386Z",
           "alerted": false,
           "title": "국산 분광기로 초고온 외계행성 대기 '15년 논쟁' 풀었다"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-29T05:14:15.169Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1516,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 845,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1623,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-29T04:44:15.431Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1769,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 993,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2021,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02988338192419825,
-      "koArticles": {
-        "81636": {
-          "since": "2026-12-29T04:44:15.337Z",
-          "alerted": false,
-          "title": "한국과학기자협회 제31대 회장에 박건형 조선일보 미래기획부장"
         }
       }
     }
