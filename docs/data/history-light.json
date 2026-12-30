@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-30T08:44:17.710Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1099,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 996,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1930,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-30T08:14:40.735Z",
     "dsstore": {
       "ok": true,
@@ -1253,38 +1279,6 @@
           "alerted": false,
           "title": "[사이언스게시판] 철도연, 중·고교생 5명에 철도기술장학금 수여 外"
         },
-        "81648": {
-          "since": "2026-12-29T08:44:13.901Z",
-          "alerted": false,
-          "title": "[과기원NOW] 이병하 GIST 명예교수, 발전기금 누적 1000만원 기탁 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-29T08:44:13.975Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1477,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1420,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2199,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.025298988040478382,
-      "koArticles": {
         "81648": {
           "since": "2026-12-29T08:44:13.901Z",
           "alerted": false,
