@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-30T08:14:40.735Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1432,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1114,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2648,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.027639329406434075,
+      "koArticles": {
+        "81670": {
+          "since": "2026-12-30T08:14:40.681Z",
+          "alerted": false,
+          "title": "표준연 신임 원장에 박연규 책임연구원…기계연은 '재공모'"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-30T07:44:15.269Z",
     "dsstore": {
       "ok": true,
@@ -1259,79 +1291,6 @@
           "title": "[과기원NOW] 이병하 GIST 명예교수, 발전기금 누적 1000만원 기탁 外"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-29T08:14:15.984Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1503,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1873,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2122,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.11777456647398844,
-      "koArticles": {
-        "81642": {
-          "since": "2026-12-29T08:14:15.897Z",
-          "alerted": false,
-          "title": "3D 데이터 조각 90% 지워도 화질 유지되는 경량화 기술"
-        },
-        "81643": {
-          "since": "2026-12-29T08:14:15.897Z",
-          "alerted": false,
-          "title": "광케이블이 지질재난 감시 진동센서로…45km 떨어진 진동도 감지"
-        },
-        "81645": {
-          "since": "2026-12-29T08:14:15.897Z",
-          "alerted": false,
-          "title": "[의학바이오게시판] 식약처, AI 가짜 의사 등 부당광고 365건 적발 外"
-        },
-        "81646": {
-          "since": "2026-12-29T08:14:15.897Z",
-          "alerted": false,
-          "title": "지구 보던 천리안위성, 서로를 찍었다…우주 감시 능력 확인"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-29T07:44:22.202Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1361,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1091,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1735,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
