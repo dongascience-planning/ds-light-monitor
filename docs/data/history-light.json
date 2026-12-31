@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-31T02:14:11.814Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1208,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 967,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2025,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-31T01:44:09.069Z",
     "dsstore": {
       "ok": true,
@@ -1290,38 +1316,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-30T01:44:26.558Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1743,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 977,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2350,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.02642369020501139,
-      "koArticles": {
-        "81654": {
-          "since": "2026-12-30T01:44:26.512Z",
-          "alerted": false,
-          "title": "6cm 크기 한곳만 절개해 '로봇 폐이식' 세계 최초 성공"
-        }
-      }
     }
   }
 ]
