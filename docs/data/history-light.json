@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-31T07:44:42.364Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1395,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1068,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2235,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-31T07:14:13.612Z",
     "dsstore": {
       "ok": true,
@@ -1263,38 +1289,6 @@
           "since": "2026-12-30T08:14:40.681Z",
           "alerted": false,
           "title": "표준연 신임 원장에 박연규 책임연구원…기계연은 '재공모'"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-30T07:44:15.269Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1377,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1945,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2543,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027332279195843686,
-      "koArticles": {
-        "81666": {
-          "since": "2026-12-30T07:44:15.207Z",
-          "alerted": false,
-          "title": "로봇 심판·용 닮은 결정…사이언스 선정 '2026 최고 뉴스 사진'"
         }
       }
     }
