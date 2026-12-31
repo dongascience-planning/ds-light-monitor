@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-31T09:14:18.167Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1430,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1257,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2282,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-31T08:43:25.520Z",
     "dsstore": {
       "ok": true,
@@ -1264,64 +1290,6 @@
           "title": "[의학바이오게시판] 서울아산병원, 국내 최초 비뇨암 로봇수술 연간 2000례 外"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-30T09:14:15.731Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1559,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1081,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2392,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.026934489842501713,
-      "koArticles": {
-        "81672": {
-          "since": "2026-12-30T09:14:15.660Z",
-          "alerted": false,
-          "title": "화학물질 합성, '교류' 정답 아냐…'직류'가 더 빠를 수도"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-30T08:44:17.710Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1099,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 996,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1930,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
