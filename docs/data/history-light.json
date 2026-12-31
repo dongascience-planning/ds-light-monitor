@@ -1,5 +1,31 @@
 [
   {
+    "ts": "2026-12-31T07:14:13.612Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1460,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1301,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2356,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0,
+      "koArticles": {}
+    }
+  },
+  {
     "ts": "2026-12-31T06:44:17.819Z",
     "dsstore": {
       "ok": true,
@@ -1271,32 +1297,6 @@
           "title": "로봇 심판·용 닮은 결정…사이언스 선정 '2026 최고 뉴스 사진'"
         }
       }
-    }
-  },
-  {
-    "ts": "2026-12-30T07:14:11.693Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1242,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1159,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2002,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
     }
   }
 ]
