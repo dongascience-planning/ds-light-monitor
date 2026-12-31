@@ -1,5 +1,42 @@
 [
   {
+    "ts": "2026-12-31T08:43:25.520Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1342,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1015,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2102,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.05875602478769796,
+      "koArticles": {
+        "81702": {
+          "since": "2026-12-31T08:43:25.403Z",
+          "alerted": false,
+          "title": "[사이언스게시판] 한국항공우주학회, 제40대 회장에 이관중 서울대 교수 外"
+        },
+        "81703": {
+          "since": "2026-12-31T08:43:25.403Z",
+          "alerted": false,
+          "title": "[과기원NOW] DGIST·알앤에스랩, 가스센서 핵심 부품 공동개발…국내 양산 추진 外"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-31T08:14:15.929Z",
     "dsstore": {
       "ok": true,
@@ -1285,38 +1322,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-30T08:14:40.735Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1432,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1114,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2648,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.027639329406434075,
-      "koArticles": {
-        "81670": {
-          "since": "2026-12-30T08:14:40.681Z",
-          "alerted": false,
-          "title": "표준연 신임 원장에 박연규 책임연구원…기계연은 '재공모'"
-        }
-      }
     }
   }
 ]
