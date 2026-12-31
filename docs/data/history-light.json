@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2026-12-31T02:44:38.862Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1403,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1099,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2267,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.0271272895896128,
+      "koArticles": {
+        "81687": {
+          "since": "2026-12-31T02:44:38.795Z",
+          "alerted": false,
+          "title": "성인 77% \"비누로 손 씻었다\"…실제 관찰하니 절반도 안돼"
+        }
+      }
+    }
+  },
+  {
     "ts": "2026-12-31T02:14:11.814Z",
     "dsstore": {
       "ok": true,
@@ -1257,58 +1289,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2590,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-30T02:44:34.913Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1476,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 791,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1964,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-30T02:14:34.170Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1408,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 790,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1969,
       "slow": false,
       "imgBroken": false
     },
