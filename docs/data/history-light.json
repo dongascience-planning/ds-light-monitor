@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2027-01-01T05:44:09.041Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1464,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1031,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1828,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.032507015902712814,
+      "koArticles": {
+        "81372": {
+          "since": "2026-12-31T23:14:23.987Z",
+          "alerted": true,
+          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
+        }
+      }
+    }
+  },
+  {
     "ts": "2027-01-01T05:14:02.936Z",
     "dsstore": {
       "ok": true,
@@ -1308,70 +1340,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-31T05:44:09.232Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1240,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 770,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2169,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0232722143864598,
-      "koArticles": {
-        "81690": {
-          "since": "2026-12-31T05:14:13.142Z",
-          "alerted": false,
-          "title": "1조원 바이오 메가펀드 눈앞…임상 3상에 2000억 투입"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-31T05:14:13.216Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1539,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1120,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2236,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.023549000951474785,
-      "koArticles": {
-        "81690": {
-          "since": "2026-12-31T05:14:13.142Z",
-          "alerted": false,
-          "title": "1조원 바이오 메가펀드 눈앞…임상 3상에 2000억 투입"
-        }
-      }
     }
   }
 ]
