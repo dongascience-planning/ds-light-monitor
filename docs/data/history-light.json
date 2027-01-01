@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2027-01-01T22:14:02.045Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1149,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1017,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1822,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03466334164588529,
+      "koArticles": {
+        "81372": {
+          "since": "2026-12-31T23:14:23.987Z",
+          "alerted": true,
+          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
+        }
+      }
+    }
+  },
+  {
     "ts": "2027-01-01T21:43:59.279Z",
     "dsstore": {
       "ok": true,
@@ -1488,58 +1520,6 @@
     "dl": {
       "ok": true,
       "elapsed": 1655,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-31T22:14:02.834Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1264,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1139,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1900,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-31T21:44:01.875Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1863,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1019,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2229,
       "slow": false,
       "imgBroken": false
     },
