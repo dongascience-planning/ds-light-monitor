@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2027-01-01T08:44:00.383Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1557,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1025,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2059,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.033518205931999036,
+      "koArticles": {
+        "81372": {
+          "since": "2026-12-31T23:14:23.987Z",
+          "alerted": true,
+          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
+        }
+      }
+    }
+  },
+  {
     "ts": "2027-01-01T08:14:02.504Z",
     "dsstore": {
       "ok": true,
@@ -1326,69 +1358,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2282,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0,
-      "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-31T08:43:25.520Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1342,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1015,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2102,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.05875602478769796,
-      "koArticles": {
-        "81702": {
-          "since": "2026-12-31T08:43:25.403Z",
-          "alerted": false,
-          "title": "[사이언스게시판] 한국항공우주학회, 제40대 회장에 이관중 서울대 교수 外"
-        },
-        "81703": {
-          "since": "2026-12-31T08:43:25.403Z",
-          "alerted": false,
-          "title": "[과기원NOW] DGIST·알앤에스랩, 가스센서 핵심 부품 공동개발…국내 양산 추진 外"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2026-12-31T08:14:15.929Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1317,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 968,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2247,
       "slow": false,
       "imgBroken": false
     },
