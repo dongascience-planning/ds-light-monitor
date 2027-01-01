@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2027-01-01T03:14:29.413Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1244,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 959,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1834,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.032507015902712814,
+      "koArticles": {
+        "81372": {
+          "since": "2026-12-31T23:14:23.987Z",
+          "alerted": true,
+          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
+        }
+      }
+    }
+  },
+  {
     "ts": "2027-01-01T02:44:30.675Z",
     "dsstore": {
       "ok": true,
@@ -1316,38 +1348,6 @@
       "untranslated": false,
       "ratio": 0,
       "koArticles": {}
-    }
-  },
-  {
-    "ts": "2026-12-31T02:44:38.862Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1403,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1099,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 2267,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.0271272895896128,
-      "koArticles": {
-        "81687": {
-          "since": "2026-12-31T02:44:38.795Z",
-          "alerted": false,
-          "title": "성인 77% \"비누로 손 씻었다\"…실제 관찰하니 절반도 안돼"
-        }
-      }
     }
   }
 ]
