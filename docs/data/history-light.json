@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2027-01-02T10:43:59.810Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1700,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 1197,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 2166,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03442298167409609,
+      "koArticles": {
+        "81372": {
+          "since": "2026-12-31T23:14:23.987Z",
+          "alerted": true,
+          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
+        }
+      }
+    }
+  },
+  {
     "ts": "2027-01-02T10:14:33.140Z",
     "dsstore": {
       "ok": true,
