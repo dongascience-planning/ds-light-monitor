@@ -1,5 +1,37 @@
 [
   {
+    "ts": "2027-01-02T17:14:03.094Z",
+    "dsstore": {
+      "ok": true,
+      "elapsed": 1564,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcom": {
+      "ok": true,
+      "elapsed": 961,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dl": {
+      "ok": true,
+      "elapsed": 1820,
+      "slow": false,
+      "imgBroken": false
+    },
+    "dotcomEn": {
+      "untranslated": false,
+      "ratio": 0.03442298167409609,
+      "koArticles": {
+        "81372": {
+          "since": "2026-12-31T23:14:23.987Z",
+          "alerted": true,
+          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
+        }
+      }
+    }
+  },
+  {
     "ts": "2027-01-02T16:43:58.268Z",
     "dsstore": {
       "ok": true,
@@ -1488,70 +1520,6 @@
     "dl": {
       "ok": true,
       "elapsed": 2086,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03466334164588529,
-      "koArticles": {
-        "81372": {
-          "since": "2026-12-31T23:14:23.987Z",
-          "alerted": true,
-          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2027-01-01T17:14:01.452Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1061,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 908,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1763,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcomEn": {
-      "untranslated": false,
-      "ratio": 0.03466334164588529,
-      "koArticles": {
-        "81372": {
-          "since": "2026-12-31T23:14:23.987Z",
-          "alerted": true,
-          "title": "양자세계의 시간과 공간 잇는 불가능에 도전하는 한국 물리학자"
-        }
-      }
-    }
-  },
-  {
-    "ts": "2027-01-01T16:44:06.857Z",
-    "dsstore": {
-      "ok": true,
-      "elapsed": 1423,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dotcom": {
-      "ok": true,
-      "elapsed": 1009,
-      "slow": false,
-      "imgBroken": false
-    },
-    "dl": {
-      "ok": true,
-      "elapsed": 1872,
       "slow": false,
       "imgBroken": false
     },
